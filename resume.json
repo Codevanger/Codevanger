@@ -1,14 +1,21 @@
 {
   "$schema": "https://raw.githubusercontent.com/jsonresume/jsonresume.org/master/packages/schema/schema.json",
+  "meta": {
+    "canonical": "https://github.com/Codevanger/Codevanger/blob/main/resume.json",
+    "locale": "en",
+    "language": "en",
+    "version": "1.5.0",
+    "lastModified": "2026-12-25"
+  },
   "basics": {
     "name": "Igor Rybakov",
-    "label": "Senior Fullstack Engineer / Tech Lead (TypeScript, React, Node.js)",
+    "label": "Senior Product Engineer / Tech Lead",
     "email": "codevanger@gmail.com",
+    "url": "https://codevanger.su",
     "location": {
-      "city": "Kaliningrad",
-      "countryCode": "RU"
+      "region": "Open to relocation to the US"
     },
-    "summary": "Senior Fullstack Engineer and technical lead with 8+ years of experience building B2B platforms and leading a team of 5 developers. Built Spairtech end to end with TypeScript, React, Next.js, NestJS, PostgreSQL, Elasticsearch, Docker, and CI/CD, including product search across a 550,000-SKU catalog. Re-architected an enterprise GIS platform, reducing rendering time for 100,000+ objects from 3.5 seconds to 200 ms and critical production bugs by 55%.",
+    "summary": "Senior Product Engineer and Tech Lead with 8+ years in enterprise GIS, B2B SaaS and e-commerce. Led five developers and cut rendering time for 100,000+ map markers from 3.5 seconds to 200 ms. Reported critical and blocker defects fell by 56%, from 61 to 27. Built and operated Spire as its sole technical owner, with search across 550,000+ SKUs. Within six months the platform generated €10,000 a month in contracts.",
     "profiles": [
       {
         "network": "GitHub",
@@ -24,37 +31,89 @@
         "network": "LinkedIn",
         "username": "codevanger",
         "url": "https://www.linkedin.com/in/codevanger/"
+      },
+      {
+        "network": "Habr Career",
+        "username": "codevanger",
+        "url": "https://career.habr.com/codevanger",
+        "x-note": "Habr Career assessments rated Angular, JavaScript, Git and web development at senior level and Rust at middle level."
       }
     ],
     "x-secondaryEmail": "me@codevanger.su",
     "x-about": [
-      "My name is Igor. I'm from Kaliningrad, Russia.",
-      "I'm a TypeScript / JavaScript engineer with 8 years experience.",
-      "I'm a full-stack developer, but I prefer to work on frontend side.",
-      "I write Rust/WASM when JavaScript isn't enough.",
-      "My favorite game — Vangers"
+      "I’m Igor Rybakov, a software engineer.",
+      "I have 8+ years of commercial experience in TypeScript and JavaScript. I work across the stack, with a preference for frontend engineering.",
+      "I use Angular, React and RxJS for web applications and Rust with WebAssembly for performance-critical work.",
+      "I have led products from concept and architecture through implementation, testing, release and operations. I work directly with customers and internal stakeholders, modernize legacy systems and mentor engineers while continuing to write production code.",
+      "My work spans startups and enterprise teams in industrial commerce (Spairtech), environmental operations (A.PRO), healthcare (MDCharts), banking and real estate.",
+      "I have operated critical services handling at least one million requests per second and gigabytes of data, with 99.99% availability requirements. I plan production changes around service continuity and data integrity.",
+      "I built a Django translation service for a modular application, with duplicate detection, storage, retrieval and bulk imports of JSON translations for new deployments.",
+      "My favorite game is Vangers."
     ],
-    "x-resumeFooter": "99% of HR stop looking for candidates before finding “the right one”."
+    "x-resumeFooter": "99% of HR stop looking for candidates before finding “the right one”.",
+    "x-openToWork": true,
+    "x-topSkills": [
+      "FreePBX",
+      "PostgreSQL",
+      "GraphQL"
+    ],
+    "x-specializations": [
+      "Software Engineer",
+      "Engineering Team Lead",
+      "Systems Engineer"
+    ]
   },
   "work": [
     {
       "name": "VS Industrie GmbH",
-      "position": "Fullstack Engineer / Technical Owner",
+      "position": "Product Engineer / Technical Owner",
       "startDate": "2026-02",
-      "summary": "Sole responsibility for development and operation of Spairtech, a technical platform for an industrial equipment distributor. Work type: Freelance",
+      "summary": "Owned Spire, the CRM and B2B commerce platform for industrial equipment distributor Spairtech, from initial design through production operations.",
       "highlights": [
-        "Acted as the sole technical owner, designing and building the 'Spairtech' B2B platform from the ground up, replacing fragmented legacy systems and manual Excel workflows.",
-        "Developed a full-stack CRM and public-facing e-commerce catalog using React, Next.js, NestJS, and Elasticsearch, including product search across 550,000 SKUs, customer management, orders, SIP telephony, and marketing campaigns (email and calls).",
-        "Built three AI systems: a knowledge-base-driven assistant helping managers use and configure the platform, including forms, dashboards, and company settings; AI crawlers combining public web research with internal database data to propose or apply product card updates; and a pilot voice AI operator integrating streaming speech recognition, interruption handling, LLM-driven dialogue, speech synthesis, and CRM reporting.",
-        "Overhauled the company's infrastructure: decommissioned a legacy PBX, consolidated servers, and replaced OpenVPN with WireGuard, cutting monthly infrastructure costs by over 50%."
+        "Designed and built Spire from scratch for Spairtech, an industrial equipment distributor. As sole technical owner, managed architecture, full-stack development, infrastructure, deployment and ongoing product development.",
+        "Launched Spire, which generated €10,000 a month in framework agreements and direct contracts for the business owner within six months.",
+        "Built a custom CRM from scratch to replace legacy software and Excel workflows. Unified customer records, orders, the catalog, correspondence, phone calls and marketing campaigns by email and phone.",
+        "Built a workflow engine that let managers configure email campaigns, schedule follow-up calls and process product catalogs and technical documents in bulk.",
+        "Launched a public B2B storefront with search across 550,000+ SKUs powered by Elasticsearch. Developed the frontend in React and Next.js, built the backend in NestJS, designed the PostgreSQL data model and integrated the catalog with the CRM.",
+        "Built an agentic pipeline with Elasticsearch, LLMs and retrieval-augmented generation (RAG) to extract structured specifications from supplier websites and technical PDFs and create product pages without manual entry.",
+        "Used two models to check extracted specifications against technical documentation and reconcile different names for the same part in supplier and internal records.",
+        "Developed AI crawlers that combined information from public websites with internal database records to update existing product pages.",
+        "Increased the share of the catalog with complete, indexed product pages from 10% to 78% by automating SEO content generation. Each complete page included the product name, part number, description, specifications, image, FAQ and related products.",
+        "Brought the site to the first page of Google search results in Russia. ChatGPT also began recommending Spairtech as a supplier and linking directly to the site.",
+        "Cut manual work for sales and marketing managers by about 70%. Integrated LLMs into their workflows and automated catalog updates and routine changes to customer and product records.",
+        "Automated onboarding for managers with an AI assistant that drew on the knowledge base to explain forms, dashboards and company settings.",
+        "Added a read-only AI assistant to the CRM that searched customer records, analyzed interaction histories and drafted personalized emails.",
+        "Built a pilot AI phone operator with streaming speech recognition (ASR), LLM dialogue and text-to-speech (TTS). A separate voice activity detector (VAD) stopped playback when callers interrupted. The operator logged call outcomes in the CRM.",
+        "Adapted the voice assistant to the way two sales managers spoke with customers using sample calls and transcripts. Tested response time, tool selection and interruptions in trial conversations.",
+        "Integrated Asterisk and FreePBX with the CRM for SIP telephony. Automatically linked calls to customer records, added interaction histories and notes, and generated phone books from CRM data.",
+        "Linked phone systems using MikroTik equipment, GoIP gateways and SIM cards from several countries. Routed calls through local numbers for customers in Germany and Russia.",
+        "Built email campaigns for marketing and customer reactivation using templates personalized with CRM data.",
+        "Cut monthly infrastructure costs by more than 50% by consolidating servers, moving telephony from a legacy CentOS and Asterisk setup to Debian and FreePBX, retiring the old PBX and a redundant server, and replacing OpenVPN with WireGuard.",
+        "Independently managed PostgreSQL, Redis, RabbitMQ and Elasticsearch in production, along with Docker, Linux servers, CI/CD pipelines, networking and service integrations."
       ],
       "url": "https://spairtech.ru/",
       "x-id": "vs",
       "x-factIds": [
         "vs-platform-ownership",
-        "vs-crm-catalog",
-        "vs-ai-systems",
-        "vs-infrastructure-overhaul"
+        "vs-revenue",
+        "vs-crm",
+        "vs-workflows",
+        "vs-catalog",
+        "vs-ai-catalog",
+        "vs-catalog-validation",
+        "vs-ai-crawlers",
+        "vs-seo",
+        "vs-search-visibility",
+        "vs-automation",
+        "vs-onboarding",
+        "vs-assistant",
+        "vs-ai-voice",
+        "vs-voice-evaluation",
+        "vs-telephony",
+        "vs-goip",
+        "vs-email",
+        "vs-infra",
+        "vs-operations"
       ],
       "x-technologies": [
         "React",
@@ -70,41 +129,125 @@
         "Asterisk",
         "FreePBX",
         "WireGuard",
-        "GraphQL"
+        "Nginx",
+        "GraphQL",
+        "LLM",
+        "RAG",
+        "GoIP",
+        "MikroTik",
+        "SIP",
+        "SEO",
+        "ASR",
+        "VAD",
+        "TTS",
+        "Tool calling",
+        "CentOS",
+        "Debian",
+        "OpenVPN"
       ],
       "x-tips": [
-        "Tip: Hiring for full-stack? This role spans React, NestJS, AI and infrastructure.",
-        "Tip: Need a technical owner? Spairtech was built and operated end to end."
+        "Built and operated Spire from the React storefront to the NestJS backend and infrastructure.",
+        "Integrated AI into catalog management, CRM workflows and telephony."
       ],
-      "x-historyNote": "The engagement began as evening freelance work alongside the main job."
+      "x-historyNote": "Started Spire as an evening freelance project alongside a full-time role and developed it into a standalone product with a partner company.",
+      "location": "Berlin, Germany",
+      "x-positionAliases": [
+        "Product Engineer",
+        "Technical Lead"
+      ],
+      "x-aiSystems": [
+        "vs-onboarding",
+        "vs-ai-crawlers",
+        "vs-ai-voice"
+      ]
     },
     {
       "name": "Big3 / A.PRO",
       "position": "Senior → Lead Frontend Engineer",
       "startDate": "2022-05",
-      "summary": "Development of an enterprise GIS platform for environmental operations and logistics.",
+      "summary": "Developed the dispatcher terminal for a GIS platform used in waste collection and fleet logistics. Progressed from senior frontend engineer to team lead.",
       "highlights": [
-        "Promoted to Lead Frontend Engineer, mentoring and managing a team of 5 developers through performance reviews, task allocation, and code quality leadership.",
-        "Drastically improved GIS platform performance by re-architecting the map rendering logic, cutting the display time for 100,000+ markers from 3.5 seconds to under 200ms, and cut regression and progression critical bugs by over 55% (from 61 in Q4 2024 to 27 in Q1 2025) in the following six months.",
-        "Developed a client-side cache using Rust/WASM and IndexedDB, which reduced dashboard CPU usage from 120% to 80%.",
-        "Architected and built a reusable, component-based UI system and a unified integration layer for geoservice APIs, standardizing development and accelerating feature delivery across teams.",
-        "Eliminated a major development bottleneck by replacing hardcoded form configurations with a dynamic admin panel, saving an estimated 2-3 hours of dev and QA time per task.",
-        "Added E2E testing with Cypress, unit testing with Jest, and JSDoc documentation with coverage percentage checks to prevent regressions.",
-        "Built internal operator tools for monitoring, adding, and moderating vehicle trackers, including authorization, filters, and tables."
+        "Led five developers and took responsibility for frontend architecture, performance, code quality, engineering practices and delivery deadlines.",
+        "Split monolithic Leaflet rendering logic into independent layers. Cut rendering time for 100,000+ markers from 3.5 seconds to about 200 ms, a roughly 17× speedup.",
+        "Profiled the rendering code, optimized marker-type checks and replaced individual HTML elements for map points. Worked with up to 500,000 points in the dispatcher terminal and targeted 60 FPS.",
+        "Built a Rust/WebAssembly cache in a Web Worker with IndexedDB, adaptive batching and delta synchronization. Moved processing of large static datasets to the browser and implemented Django-style filtering locally.",
+        "Reduced average CPU utilization during database access from 120% to 80% under comparable workloads through client-side caching and filtering. Internal monitoring showed a drop of 40 percentage points, or about 33%.",
+        "Reduced reported blocker and critical production defects by 56%, from 61 in H2 2024 to 27 in H1 2025, by isolating application domains and adding automated tests, documentation and CI checks.",
+        "Cut user-reported incidents by 50% by isolating application domains so changes in one area no longer broke adjacent features.",
+        "Cut Terminal UI response time by 90%, from 3 seconds to 0.3 seconds, in load tests of user workflows.",
+        "Developed an enterprise GIS platform for environmental operations and logistics covering 12 regions and at least 2,000 vehicles.",
+        "Helped secure a contract for a nationwide rollout in Kazakhstan by defining the frontend scope, breaking the work into tasks and assigning owners.",
+        "Helped finalize a deployment contract with the Moscow Region government. A supervisor recognized this work as a significant contribution to securing the Moscow Region and Kazakhstan contracts.",
+        "Led the team through on-time delivery of a government contract.",
+        "Delivered key features two months ahead of schedule.",
+        "Moved hardcoded Terminal form templates into an admin panel so analysts could edit them directly. Saved an average of 2–3 hours per change across frontend development, testing, regression checks and production deployment.",
+        "Separated modules, removed hardcoded settings and simplified changes to standard forms in Terminal. A comparison of two tasks in the H1 2025 performance review showed a fourfold reduction in completion time (75%).",
+        "Saved 2–3 hours per bug fix by reorganizing code and configuration so developers could trace changes and identify regressions faster.",
+        "Designed a reusable Angular component library with independent settings for each client, standardizing development across teams and speeding up feature delivery and customization.",
+        "Unified DaData and Yandex Geo API behind a common geospatial middleware layer, making it easier to integrate new providers and expand coverage to other countries.",
+        "Worked with a colleague to separate NCALayer and CryptoPro into independent electronic signature modules, cutting integration time for subsequent providers to one third.",
+        "Automated batch signing and bulk route transfers in the electronic document workflow and added document reconciliation.",
+        "Built an internal operator interface for registering and moderating vehicle trackers and monitoring vehicles in real time, with access controls, filters and tables.",
+        "Built the frontend for route optimization across 5,000+ stops using a traveling salesman problem (TSP) solver.",
+        "Built a map-based visual analytics module to help users make decisions faster.",
+        "Implemented data filtering and fixed defects in the Python/Django backend.",
+        "Adapted the legacy application for smartphones and tablets, helping retain customers by preserving access to familiar features during the transition to the new system.",
+        "Built a localization system with a WYSIWYG editor.",
+        "Took part in hiring developers, including technical interviews.",
+        "Onboarded and trained new developers, mentored five engineers and conducted performance reviews.",
+        "Worked directly with clients on calls to clarify technical requirements and agreed on scope with project managers and analysts.",
+        "Translated client requirements into tasks, estimated and assigned work, and planned sprints around dependencies between frontend, backend and design teams.",
+        "Helped investigate and resolve incidents as they arose.",
+        "Introduced continuous peer review across the team so every developer reviewed everyone else’s code, including the team lead’s.",
+        "Defined the capabilities and expected behavior of a feature testing environment and worked with DevOps to develop it.",
+        "Made performance a development priority and worked with QA to define test scenarios, performance metrics and procedures for locating and fixing defects.",
+        "Introduced Cypress end-to-end tests, Jest unit tests and continuous integration checks to improve reliability.",
+        "Created a project wiki and set technical documentation standards for developers, analysts, implementation specialists and QA engineers.",
+        "Introduced Compodoc to generate code documentation and track documentation coverage."
       ],
       "url": "https://big3.ru/",
       "x-id": "big3",
       "x-factIds": [
-        "big3-leadership-rewrite",
-        "big3-performance-quality-rewrite",
-        "big3-cache-cpu-rewrite",
-        "big3-ui-geo-rewrite",
-        "big3-forms-rewrite",
-        "big3-testing-documentation",
-        "big3-trackers"
+        "big3-lead",
+        "big3-map",
+        "big3-map-profiling",
+        "big3-cache",
+        "big3-cpu",
+        "big3-bugs",
+        "big3-incidents",
+        "big3-response",
+        "big3-platform",
+        "big3-contract",
+        "big3-moscow-contract",
+        "big3-government-delivery",
+        "big3-early-delivery",
+        "big3-config",
+        "big3-terminal-tasks",
+        "big3-debugging",
+        "big3-ui",
+        "big3-geo",
+        "big3-signing",
+        "big3-documents",
+        "big3-trackers",
+        "big3-tsp",
+        "big3-analytics",
+        "big3-backend",
+        "big3-mobile",
+        "big3-localization",
+        "big3-hiring",
+        "big3-mentoring",
+        "big3-client-requirements",
+        "big3-planning",
+        "big3-incident-response",
+        "big3-review",
+        "big3-feature-environment",
+        "big3-qa",
+        "big3-testing",
+        "big3-docs",
+        "big3-compodoc"
       ],
       "x-technologies": [
-        "Angular",
+        "Angular 17",
         "TypeScript",
         "RxJS",
         "NgRx",
@@ -116,11 +259,20 @@
         "SCSS",
         "Node.js",
         "Jest",
-        "Cypress"
+        "Cypress",
+        "Compodoc",
+        "NCALayer",
+        "CryptoPro",
+        "DaData",
+        "Yandex Geo API",
+        "ngx-admin",
+        "IndexedDB",
+        "HTML",
+        "Web Workers"
       ],
       "x-tips": [
-        "Tip: Need frontend performance? 100,000+ map markers now render in under 200 ms.",
-        "Tip: Need a technical lead? I mentored five developers in this role."
+        "Rendered 100,000+ map markers in about 200 ms.",
+        "Led and mentored five frontend developers."
       ],
       "endDate": "2026-07",
       "x-rolePeriods": [
@@ -165,117 +317,172 @@
           "basis": "author_reported_comparison",
           "period": "2025-H1"
         }
-      ]
+      ],
+      "location": "Moscow, Russia",
+      "x-technologyVersions": {
+        "Angular": "17"
+      }
     },
     {
-      "name": "Societe Generale",
+      "name": "Rosbank (Société Générale Group)",
       "position": "Senior Frontend Engineer",
       "startDate": "2021-07",
-      "summary": "MVP dashboard for monitoring currencies and stock market indices.",
+      "summary": "Developed a configurable trading dashboard for real-time market monitoring.",
       "highlights": [
-        "Developed and delivered an MVP for a currency and stock market monitoring dashboard, enabling traders to use configurable layouts and workspaces.",
-        "Built a flexible subscription engine allowing users to create custom alerts based on user-defined formulas and triggers.",
-        "Engineered the core UI with modular, reusable components, setting the foundation for future feature expansion."
+        "Delivered an MVP trading dashboard for monitoring exchange rates, stocks and market indices in real time.",
+        "Built an alert subscription system that let traders define and reuse formulas and triggers for each currency or index they tracked.",
+        "Designed the subscription system without a fixed limit on active subscriptions and kept the interface responsive under heavy data loads.",
+        "Built a drag-and-drop grid so traders could arrange dashboard widgets and choose which values to monitor in each workspace.",
+        "Made all interface elements configurable across the applications, including windows and menus. Users could personalize their tools and developers could implement changes faster.",
+        "Built the core interface from reusable Angular components so new features could share the same UI modules."
       ],
-      "url": "https://www.societegenerale.com/",
+      "url": "https://rosbank.ru/",
       "x-id": "rosbank",
       "x-factIds": [
         "ros-dashboard",
         "ros-subscriptions",
+        "ros-scale",
+        "ros-layout",
+        "ros-customization",
         "ros-config"
       ],
       "x-technologies": [
+        "React",
         "Angular",
         "TypeScript",
         "RxJS",
         "SCSS"
       ],
       "x-tips": [
-        "Tip: Hiring for fintech? This role delivered a real-time market monitoring dashboard.",
-        "Tip: Need reusable UI? This role established modular Angular components."
+        "Built a real-time dashboard for traders.",
+        "Created reusable Angular components and configurable workspaces."
       ],
       "endDate": "2022-05",
-      "x-skillExposure": [
+      "x-startDatePrecision": "Started at the July/August 2021 boundary; month normalized to July.",
+      "location": "Moscow, Russia",
+      "x-links": [
         {
-          "skill": "React",
-          "scope": "limited_incidental"
+          "name": "Société Générale",
+          "url": "https://www.societegenerale.com/"
         }
-      ],
-      "x-startDatePrecision": "Started at the July/August 2021 boundary; month normalized to July."
+      ]
     },
     {
       "name": "SmartDeal",
-      "position": "Sole Frontend Engineer",
+      "position": "Senior Frontend Engineer",
       "startDate": "2020-02",
-      "summary": "Frontend development for a real estate transaction automation product.",
+      "summary": "Developed the frontend for real estate transactions, including Triangular Deal, document generation and electronic signing.",
       "highlights": [
-        "As the sole frontend developer, owned the entire user-facing application for a real estate transaction platform, which was later acquired by industry leaders CIAN and PSB.",
-        "Built a dynamic document generation system supporting 17+ document types with customizable templates, automating a critical part of the transaction workflow.",
-        "Implemented SMS-based electronic signing and real-time application status tracking, significantly improving user experience and transaction speed."
+        "Built and delivered the entire Angular interface for Triangular Deal as the project’s sole frontend engineer.",
+        "Automated document generation for mortgage and other real estate transactions, covering 17 standard document types for deals with developers and clients.",
+        "Added customizable templates so users could generate documents for transaction scenarios beyond the standard set.",
+        "Implemented simple electronic signatures using SMS verification. When a party entered the code in the application, the document was signed automatically, reducing signing time to minutes.",
+        "Implemented real-time tracking of transaction applications to keep their status and related data up to date.",
+        "Worked on a real estate transaction product that CIAN and PSB later acquired."
       ],
       "url": "https://smartdeal.pro/",
       "x-id": "smartdeal",
       "x-factIds": [
-        "smart-ownership-acquisition",
-        "smart-generation-rewrite",
-        "smart-signing-tracking"
+        "smart-ownership",
+        "smart-generation",
+        "smart-templates",
+        "smart-signing",
+        "smart-monitoring",
+        "smart-acquisition"
       ],
       "x-technologies": [
+        "React",
         "Angular",
         "TypeScript",
         "RxJS",
         "JavaScript",
         "HTML",
-        "CSS"
+        "CSS",
+        "SMS"
       ],
       "x-tips": [
-        "Tip: Need product ownership? Igor owned the entire user-facing application.",
-        "Tip: Hiring for automation? This role delivered 17+ document types and SMS signing."
+        "Owned the frontend of Triangular Deal.",
+        "Automated document generation and electronic signing by SMS."
       ],
       "endDate": "2021-07",
-      "x-skillExposure": [
+      "x-links": [
         {
-          "skill": "React",
-          "scope": "limited_incidental"
+          "name": "Triangular deal product page",
+          "url": "https://smartdeal.pro/triangular-deal"
         }
+      ],
+      "location": "Moscow, Russia",
+      "x-positionAliases": [
+        "Frontend Developer",
+        "Sole Frontend Engineer (Triangular Deal)"
       ]
     },
     {
       "name": "Freelance",
-      "position": "Fullstack Engineer",
-      "startDate": "2020-07",
-      "summary": "MVP application with an interactive map for a civic campaign in the Komi Republic.",
+      "position": "Full-Stack Product Engineer",
+      "startDate": "2020-02",
+      "summary": "Delivered two projects, the Rodina Resheniy mobile GIS app in the Komi Republic and a service platform for residents and property managers.",
       "highlights": [
-        "Built an MVP in three days with an interactive map, voting and feedback; deployed ASP.NET Core, MS SQL and Angular/Ionic, then handed the system to the customer for launch."
+        "Independently built the mobile GIS app and backend for the Rodina Resheniy civic campaign in the Komi Republic in three days. The MVP included an interactive map, voting and feedback.",
+        "Deployed the Rodina Resheniy system built with Angular, Ionic, ASP.NET Core and SQL Server on Windows Server without containers and handed it over to the client for launch.",
+        "Built a messaging and ticketing system where residents could contact their property management company and staff could process incoming service requests.",
+        "Delivered an Ionic mobile app for residents, an Angular web interface for support staff and an ASP.NET Core backend for the property management platform."
       ],
-      "url": "https://fl.ru/",
+      "url": "https://www.bnkomi.ru/data/news/117319/",
+      "x-links": [
+        {
+          "name": "News coverage (BNKomi)",
+          "url": "https://www.bnkomi.ru/data/news/117319/"
+        },
+        {
+          "name": "Mobile app (APKPure mirror)",
+          "url": "https://apkpure.net/es/%D1%80%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0-%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B9/com.rodina.ofsolution"
+        },
+        {
+          "name": "Presentation coverage (KomiOnline)",
+          "url": "https://komionline.ru/news/prezentacziya-mobilnogo-prilozheniya-rodina-reshenij-sostoyalas-v-syktyvkare"
+        }
+      ],
       "x-id": "civic",
       "x-factIds": [
-        "civic-mvp"
+        "civic-mvp",
+        "civic-deployment",
+        "civic-hcs",
+        "civic-hcs-apps"
       ],
       "x-technologies": [
         "Angular",
         "Ionic",
         "ASP.NET Core",
-        "MS SQL"
+        "Microsoft SQL Server",
+        "Nginx",
+        "Windows Server",
+        ".NET Core"
       ],
       "x-tips": [
-        "Tip: Need fast delivery? This full-stack MVP was built in three days.",
-        "Tip: Hiring for GIS? This project combined an interactive map, voting and feedback."
+        "Built a mobile GIS MVP with voting and feedback in three days.",
+        "Delivered a resident app, a support interface and a backend for property management."
       ],
-      "endDate": "2020-07"
+      "endDate": "2020-07",
+      "location": "Saint Petersburg, Russia",
+      "x-positionAliases": [
+        "Product Engineer",
+        "Full Stack Developer"
+      ]
     },
     {
       "name": "ETAI",
-      "position": "Fullstack Engineer",
+      "position": "Full-Stack Product Engineer",
       "startDate": "2018-02",
-      "summary": "Development of an EMR/EHR platform and eTIME, a project management application.",
+      "summary": "Developed modules for Physician’s Solution® EMR/EHR (MDCharts / UniEHR) and built the frontend for eTIME, a project management application.",
       "highlights": [
-        "Built interactive SVG anatomy maps with predefined regions and medical labels, replacing manual drawing and labeling by clinicians.",
-        "Developed a C# scanning service on .NET Framework 4.5: a WebSocket devices command listed scanners, while scan with a device ID returned a base64 image to the browser.",
-        "Developed SQL scripts for updating medication data and ICD-10/ICD-11 classifications.",
-        "Built the eTIME frontend from scratch, including registration, boards, tasks, comments, profiles and workspaces.",
-        "Implemented task update synchronization through WebSocket/SignalR and workspace onboarding through email invitations."
+        "Built an interactive SVG anatomy map for biopsy orders in Physician’s Solution® EMR/EHR. Clinicians selected a precise anatomical site to insert its medical name into the order, replacing manual drawing and labeling.",
+        "Built a local C# service with ASP.NET and .NET Framework 4.5 so clinicians could scan documents from IE6 on Windows XP. Over WebSocket, the devices command listed scanners and the scan command accepted a device ID and returned a Base64 image to the browser.",
+        "Wrote SQL scripts to migrate medication and ICD-11 data. Automated updates to medication records and ICD-10 and ICD-11 classifications in an EMR system in development since 2003.",
+        "Implemented more than 20 UI and UX improvements in the EMR system based on feedback from physicians.",
+        "Built the Angular frontend for eTIME, a project management application, from scratch. Implemented registration, user profiles, company workspaces, boards, tasks and comments.",
+        "Integrated the eTIME frontend with a SignalR backend over WebSocket to synchronize task statuses and other updates across users in real time.",
+        "Introduced one-click email invitations that let new users join their company’s eTIME workspace without registering first."
       ],
       "url": "https://etai-group.com/",
       "x-id": "etai",
@@ -283,8 +490,10 @@
         "etai-anatomy",
         "etai-scanning",
         "etai-data",
+        "etai-ux",
         "etai-etime",
-        "etai-sync"
+        "etai-sync",
+        "etai-invitations"
       ],
       "x-technologies": [
         "Angular",
@@ -292,152 +501,100 @@
         "ASP.NET",
         "ASP.NET Core",
         "SQL",
-        "MS SQL",
+        "Microsoft SQL Server",
         "WebSocket",
         "SignalR",
         "jQuery",
         "VBScript",
-        "LINQ"
+        "LINQ",
+        "React",
+        ".NET Framework 4.5",
+        "SVG",
+        "Internet Explorer 6",
+        "Windows XP"
       ],
       "x-tips": [
-        "Tip: Hiring for healthcare? This role covered EMR/EHR and medical data workflows.",
-        "Tip: Need real-time experience? eTIME used WebSocket and SignalR synchronization."
+        "Built clinical tools for anatomy mapping, document scanning and medical data updates.",
+        "Integrated WebSocket and SignalR for real-time updates in eTIME."
       ],
-      "endDate": "2020-02"
+      "endDate": "2020-02",
+      "x-links": [
+        {
+          "name": "MDCharts EHR (Physician's Solution / UniEHR)",
+          "url": "https://mdchartsehr.com/"
+        },
+        {
+          "name": "eTIME",
+          "url": "https://etime.su"
+        }
+      ],
+      "location": "Smolensk, Russia",
+      "x-positionAliases": [
+        "Product Engineer",
+        "Full Stack Engineer"
+      ]
     }
   ],
-  "publications": [
+  "volunteer": [
     {
-      "name": "How to Speed Up a GIS Platform and Keep Your Sanity (Mostly)",
-      "publisher": "LinkedIn",
-      "releaseDate": "2026-02-26",
-      "url": "https://www.linkedin.com/pulse/how-speed-up-gis-platform-keep-your-sanity-mostly-igor-rybakov-welwf/",
-      "summary": "A discussion of modular map architecture and client-side caching with Rust/WASM and IndexedDB.",
-      "x-id": "gis-performance"
-    }
-  ],
-  "skills": [
-    {
-      "name": "Frontend",
-      "keywords": [
-        "Angular",
-        "React",
-        "Next.js",
-        "TypeScript",
-        "RxJS",
-        "NgRx",
-        "Electron",
-        "Jest",
-        "Cypress"
+      "organization": "Proactivity Group",
+      "position": "Expert Jury Member, Runet Rating 2026",
+      "location": "Russia",
+      "url": "https://awards.ratingruneta.ru/experts",
+      "startDate": "2026-10",
+      "endDate": "2026-11",
+      "highlights": [
+        "Evaluated websites in the “Culture, Arts and Society”, “Adaptive Design” and “Single-Page Websites and Landing Pages” categories, as well as mobile apps."
       ],
-      "x-id": "frontend"
-    },
-    {
-      "name": "Backend",
-      "keywords": [
-        "Node.js",
-        "NestJS",
-        "Python",
-        "Django",
-        "GraphQL",
-        "Microservices"
-      ],
-      "x-id": "backend"
-    },
-    {
-      "name": "Performance",
-      "keywords": [
-        "Rust",
-        "WebAssembly"
-      ],
-      "x-id": "performance"
-    },
-    {
-      "name": "Data & Messaging",
-      "keywords": [
-        "PostgreSQL",
-        "Redis",
-        "RabbitMQ",
-        "Elasticsearch",
-        "MS SQL",
-        "SQLite"
-      ],
-      "x-id": "data-messaging"
-    },
-    {
-      "name": "DevOps",
-      "keywords": [
-        "Docker",
-        "Kubernetes",
-        "Linux",
-        "Nginx",
-        "AWS",
-        "CI/CD"
-      ],
-      "x-id": "devops"
-    },
-    {
-      "name": "GIS",
-      "keywords": [
-        "Leaflet",
-        "Geoservice APIs"
-      ],
-      "x-id": "gis"
-    }
-  ],
-  "languages": [
-    {
-      "language": "Russian",
-      "fluency": "Native",
-      "x-id": "ru"
-    },
-    {
-      "language": "English",
-      "fluency": "Professional Working Proficiency (C1)",
-      "x-id": "en"
-    }
-  ],
-  "interests": [
-    {
-      "name": "Programming"
-    },
-    {
-      "name": "Gaming"
-    },
-    {
-      "name": "Board games"
-    },
-    {
-      "name": "Plastic modeling"
-    },
-    {
-      "name": "Reading"
+      "x-id": "proactivity-runet-2026",
+      "x-type": "jury_service",
+      "custom": {
+        "tags": [
+          "jury",
+          "web",
+          "mobile"
+        ]
+      }
     }
   ],
   "projects": [
     {
       "name": "active-inference",
-      "description": "An Active Inference implementation in TypeScript/JavaScript published as an npm package.",
+      "description": "Published a TypeScript and JavaScript implementation of Friston’s Active Inference on npm. It includes Dirichlet learning, Expected Free Energy, multi-step planning, seven Vitest suites and CI on Node.js.",
       "url": "https://www.npmjs.com/package/active-inference",
       "keywords": [
         "TypeScript",
-        "JavaScript"
+        "JavaScript",
+        "Active Inference",
+        "Vitest",
+        "Node.js"
       ],
       "roles": [
         "Creator"
       ],
-      "x-id": "active-inference"
+      "x-id": "active-inference",
+      "x-links": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/Codevanger/active-inference"
+        },
+        {
+          "name": "npm",
+          "url": "https://www.npmjs.com/package/active-inference"
+        }
+      ]
     },
     {
       "name": "TypeMUD",
-      "description": "A modular MUD/roguelike platform with an Angular/Electron client, Deno/WebSocket server and NestJS API.",
+      "description": "A modular MUD/roguelike platform with an Angular/Electron client, a Deno/WebSocket server with a custom Dependency Injection container, and a NestJS API.",
       "url": "https://github.com/Codevanger/TypeMUD-Instance",
       "keywords": [
         "Angular",
         "Electron",
         "Deno",
         "WebSocket",
-        "NestJS"
+        "NestJS",
+        "TypeORM"
       ],
       "roles": [
         "Creator"
@@ -465,7 +622,7 @@
     },
     {
       "name": "Nights of the Sleeping God",
-      "description": "A Rust game available in Steam Early Access; development continues.",
+      "description": "Created a Rust game available in Steam Early Access and continued development after launch.",
       "url": "https://store.steampowered.com/app/4620980/Nights_of_the_Sleeping_God/",
       "keywords": [
         "Rust"
@@ -479,11 +636,14 @@
       "x-statusAsOf": "2026-10-01"
     },
     {
-      "name": "This site!",
-      "description": "Personal site built with XP.css.",
+      "name": "CodeVanger personal website",
+      "description": "Built a personal site with XP.css and a BM25 matcher that selects experience for each vacancy and generates a two-page PDF resume in English or Russian.",
       "url": "https://github.com/Codevanger/Home-Page",
       "keywords": [
-        "XP.css"
+        "XP.css",
+        "BM25",
+        "TypeScript",
+        "PDF"
       ],
       "roles": [
         "Creator"
@@ -493,50 +653,424 @@
         {
           "name": "XP.css",
           "url": "https://github.com/botoxparty/XP.css"
+        },
+        {
+          "name": "Live",
+          "url": "https://codevanger.su"
         }
       ]
     }
   ],
-  "meta": {
-    "canonical": "https://github.com/Codevanger/Codevanger/blob/main/resume.json",
-    "version": "1.0.0",
-    "lastModified": "2026-11-03T00:00:00",
-    "locale": "en",
-    "language": "en"
-  },
+  "publications": [
+    {
+      "name": "How to Speed Up a GIS Platform and Keep Your Sanity (Mostly)",
+      "publisher": "LinkedIn",
+      "releaseDate": "2026-02-26",
+      "url": "https://www.linkedin.com/pulse/how-speed-up-gis-platform-keep-your-sanity-mostly-igor-rybakov-welwf/",
+      "summary": "A discussion of modular map architecture and client-side caching with Rust/WASM and IndexedDB.",
+      "x-id": "gis-performance"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Frontend",
+      "keywords": [
+        "Angular",
+        "React",
+        "Next.js",
+        "TypeScript",
+        "RxJS",
+        "NgRx",
+        "Electron",
+        "Jest",
+        "Cypress",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "SCSS",
+        "Ionic",
+        "SVG",
+        "Webpack",
+        "jQuery",
+        "ngx-admin"
+      ],
+      "x-id": "frontend",
+      "x-levels": {
+        "Angular": "advanced",
+        "React": "intermediate",
+        "TypeScript": "advanced",
+        "RxJS": "advanced",
+        "Electron": "advanced",
+        "Jest": "intermediate",
+        "Cypress": "intermediate",
+        "JavaScript": "advanced",
+        "Webpack": "intermediate"
+      }
+    },
+    {
+      "name": "Backend",
+      "keywords": [
+        "Node.js",
+        "NestJS",
+        "Python",
+        "Django",
+        "GraphQL",
+        "Microservices",
+        "C#",
+        "ASP.NET",
+        "ASP.NET Core",
+        ".NET Framework",
+        "REST API",
+        "WebSocket",
+        "SignalR",
+        "LINQ",
+        "VBScript"
+      ],
+      "x-id": "backend",
+      "x-levels": {
+        "Node.js": "advanced",
+        "NestJS": "intermediate",
+        "REST API": "intermediate",
+        "WebSocket": "advanced"
+      }
+    },
+    {
+      "name": "Performance",
+      "keywords": [
+        "Rust",
+        "WebAssembly",
+        "Web Workers",
+        "IndexedDB",
+        "Profiling",
+        "Load testing"
+      ],
+      "x-id": "performance",
+      "x-levels": {
+        "WebAssembly": "intermediate"
+      }
+    },
+    {
+      "name": "Data & Messaging",
+      "keywords": [
+        "PostgreSQL",
+        "Redis",
+        "RabbitMQ",
+        "Elasticsearch",
+        "Microsoft SQL Server",
+        "SQLite",
+        "SQL",
+        "Data migration"
+      ],
+      "x-id": "data-messaging",
+      "x-levels": {
+        "PostgreSQL": "intermediate",
+        "Redis": "intermediate",
+        "RabbitMQ": "intermediate",
+        "Elasticsearch": "advanced"
+      }
+    },
+    {
+      "name": "DevOps",
+      "keywords": [
+        "Docker",
+        "Linux",
+        "Nginx",
+        "Azure",
+        "CI/CD",
+        "Git",
+        "Debian",
+        "CentOS",
+        "Windows Server",
+        "WireGuard",
+        "OpenVPN",
+        "MikroTik"
+      ],
+      "x-id": "devops",
+      "x-levels": {
+        "Docker": "advanced",
+        "Linux": "intermediate",
+        "Nginx": "intermediate",
+        "CI/CD": "intermediate",
+        "Git": "advanced"
+      }
+    },
+    {
+      "name": "GIS",
+      "keywords": [
+        "Leaflet",
+        "Geoservice APIs",
+        "DaData",
+        "Yandex Geo API",
+        "Vehicle tracking",
+        "Route planning",
+        "TSP"
+      ],
+      "x-id": "gis",
+      "x-levels": {
+        "Leaflet": "intermediate"
+      }
+    },
+    {
+      "name": "AI and automation",
+      "keywords": [
+        "LLM",
+        "RAG",
+        "AI agents",
+        "Tool calling",
+        "ASR",
+        "VAD",
+        "TTS",
+        "Knowledge bases",
+        "PDF data extraction"
+      ],
+      "x-id": "ai"
+    },
+    {
+      "name": "Telephony and integrations",
+      "keywords": [
+        "Asterisk",
+        "FreePBX",
+        "GoIP",
+        "SIP",
+        "NCALayer",
+        "CryptoPro",
+        "Electronic signatures",
+        "EDI"
+      ],
+      "x-id": "communications"
+    },
+    {
+      "name": "Engineering practices",
+      "keywords": [
+        "Code review",
+        "Unit testing",
+        "E2E testing",
+        "Compodoc",
+        "Technical documentation",
+        "Incident response"
+      ],
+      "x-id": "engineering",
+      "x-levels": {
+        "Code review": "advanced"
+      }
+    },
+    {
+      "name": "Product and team leadership",
+      "keywords": [
+        "Agile Project Management",
+        "Product management",
+        "People management",
+        "Business process optimization",
+        "Technical specifications",
+        "Hiring",
+        "Mentoring",
+        "Sprint planning",
+        "Stakeholder management"
+      ],
+      "x-id": "leadership",
+      "x-levels": {
+        "Agile Project Management": "advanced",
+        "Product management": "advanced",
+        "People management": "advanced",
+        "Business process optimization": "advanced",
+        "Technical specifications": "advanced"
+      }
+    }
+  ],
+  "languages": [
+    {
+      "language": "Russian",
+      "fluency": "Native",
+      "x-id": "ru"
+    },
+    {
+      "language": "English",
+      "fluency": "Professional Working Proficiency (C1)",
+      "x-id": "en"
+    }
+  ],
+  "education": [
+    {
+      "x-id": "sbk",
+      "institution": "СБК",
+      "area": "Computer Information Technology",
+      "studyType": "Computer Programming Technician",
+      "endDate": "2019",
+      "x-educationLevelAsListed": "Высшее образование"
+    }
+  ],
+  "certificates": [
+    {
+      "x-id": "learn-python-2",
+      "name": "Learn Python 2 Course"
+    },
+    {
+      "x-id": "learn-html",
+      "name": "Learn HTML Course"
+    }
+  ],
+  "interests": [
+    {
+      "name": "Programming"
+    },
+    {
+      "name": "Gaming"
+    },
+    {
+      "name": "Board games"
+    },
+    {
+      "name": "Plastic modeling"
+    },
+    {
+      "name": "Reading"
+    }
+  ],
   "x-facts": [
+    {
+      "id": "vs-platform-ownership",
+      "employmentId": "vs",
+      "text": "Designed and built Spire from scratch for Spairtech, an industrial equipment distributor. As sole technical owner, managed architecture, full-stack development, infrastructure, deployment and ongoing product development.",
+      "tags": [
+        "ownership",
+        "architecture",
+        "fullstack"
+      ],
+      "x-technologies": [
+        "React",
+        "Next.js",
+        "NestJS",
+        "PostgreSQL",
+        "Elasticsearch",
+        "RabbitMQ",
+        "Docker"
+      ],
+      "x-product": "Spire"
+    },
+    {
+      "id": "vs-revenue",
+      "employmentId": "vs",
+      "text": "Launched Spire, which generated €10,000 a month in framework agreements and direct contracts for the business owner within six months.",
+      "tags": [
+        "product",
+        "business-impact"
+      ],
+      "x-technologies": [],
+      "metrics": {
+        "monthlyContractValue": 10000,
+        "currency": "EUR",
+        "monthsAfterLaunch": 6,
+        "contractTypes": [
+          "framework",
+          "direct"
+        ]
+      },
+      "x-product": "Spire"
+    },
     {
       "id": "vs-crm",
       "employmentId": "vs",
-      "text": "Designed and built a CRM from scratch, unifying customers, orders, catalog, communications, telephony and email campaigns; replaced legacy software and fragmented Excel workflows.",
+      "text": "Built a custom CRM from scratch to replace legacy software and Excel workflows. Unified customer records, orders, the catalog, correspondence, phone calls and marketing campaigns by email and phone.",
       "tags": [
         "fullstack",
         "architecture",
         "crm"
-      ]
+      ],
+      "x-technologies": [
+        "React",
+        "Next.js",
+        "NestJS",
+        "PostgreSQL"
+      ],
+      "x-product": "Spire"
+    },
+    {
+      "id": "vs-workflows",
+      "employmentId": "vs",
+      "text": "Built a workflow engine that let managers configure email campaigns, schedule follow-up calls and process product catalogs and technical documents in bulk.",
+      "tags": [
+        "crm",
+        "automation"
+      ],
+      "x-technologies": [],
+      "x-product": "Spire"
     },
     {
       "id": "vs-catalog",
       "employmentId": "vs",
-      "text": "Built and launched a B2B website and catalog, covering frontend, backend, data modeling, search, SEO, CRM integration and deployment.",
+      "text": "Launched a public B2B storefront with search across 550,000+ SKUs powered by Elasticsearch. Developed the frontend in React and Next.js, built the backend in NestJS, designed the PostgreSQL data model and integrated the catalog with the CRM.",
       "tags": [
         "frontend",
         "backend",
         "search",
         "seo"
-      ]
+      ],
+      "x-technologies": [
+        "React",
+        "Next.js",
+        "NestJS",
+        "PostgreSQL",
+        "Elasticsearch"
+      ],
+      "metrics": {
+        "skuLowerBound": 550000
+      },
+      "x-product": "Spire"
     },
     {
       "id": "vs-ai-catalog",
       "employmentId": "vs",
-      "text": "Built an agentic AI pipeline to generate product pages from technical documentation.",
+      "text": "Built an agentic pipeline with Elasticsearch, LLMs and retrieval-augmented generation (RAG) to extract structured specifications from supplier websites and technical PDFs and create product pages without manual entry.",
       "tags": [
         "ai",
         "automation",
         "data-extraction"
       ],
+      "x-technologies": [
+        "Elasticsearch",
+        "LLM",
+        "RAG"
+      ],
+      "x-product": "Spire"
+    },
+    {
+      "id": "vs-catalog-validation",
+      "employmentId": "vs",
+      "text": "Used two models to check extracted specifications against technical documentation and reconcile different names for the same part in supplier and internal records.",
+      "tags": [
+        "ai",
+        "data-quality"
+      ],
+      "x-technologies": [
+        "LLM"
+      ],
+      "x-product": "Spire"
+    },
+    {
+      "id": "vs-ai-crawlers",
+      "employmentId": "vs",
+      "text": "Developed AI crawlers that combined information from public websites with internal database records to update existing product pages.",
+      "tags": [
+        "ai",
+        "data-extraction"
+      ],
+      "x-technologies": [
+        "AI"
+      ],
+      "x-product": "Spire"
+    },
+    {
+      "id": "vs-seo",
+      "employmentId": "vs",
+      "text": "Increased the share of the catalog with complete, indexed product pages from 10% to 78% by automating SEO content generation. Each complete page included the product name, part number, description, specifications, image, FAQ and related products.",
+      "tags": [
+        "seo",
+        "automation"
+      ],
+      "x-technologies": [
+        "SEO"
+      ],
       "reportedMetrics": {
-        "manualWorkReductionApproxPercent": 70,
         "seoCoverageBeforePercent": 10,
         "seoCoverageAfterPercent": 78,
         "measurement": "author_reported_estimate",
@@ -549,142 +1083,296 @@
           "part number",
           "related products"
         ]
-      }
+      },
+      "x-product": "Spire"
+    },
+    {
+      "id": "vs-search-visibility",
+      "employmentId": "vs",
+      "text": "Brought the site to the first page of Google search results in Russia. ChatGPT also began recommending Spairtech as a supplier and linking directly to the site.",
+      "tags": [
+        "seo",
+        "search"
+      ],
+      "x-technologies": [
+        "SEO"
+      ],
+      "x-product": "Spire"
+    },
+    {
+      "id": "vs-automation",
+      "employmentId": "vs",
+      "text": "Cut manual work for sales and marketing managers by about 70%. Integrated LLMs into their workflows and automated catalog updates and routine changes to customer and product records.",
+      "tags": [
+        "automation",
+        "crm",
+        "ai"
+      ],
+      "x-technologies": [
+        "LLM",
+        "RAG"
+      ],
+      "reportedMetrics": {
+        "manualWorkReductionApproxPercent": 70,
+        "measurement": "author_reported_estimate"
+      },
+      "x-product": "Spire"
+    },
+    {
+      "id": "vs-onboarding",
+      "employmentId": "vs",
+      "text": "Automated onboarding for managers with an AI assistant that drew on the knowledge base to explain forms, dashboards and company settings.",
+      "tags": [
+        "ai",
+        "onboarding"
+      ],
+      "x-technologies": [
+        "AI"
+      ],
+      "x-product": "Spire"
+    },
+    {
+      "id": "vs-assistant",
+      "employmentId": "vs",
+      "text": "Added a read-only AI assistant to the CRM that searched customer records, analyzed interaction histories and drafted personalized emails.",
+      "tags": [
+        "ai",
+        "crm"
+      ],
+      "x-technologies": [
+        "AI"
+      ],
+      "x-product": "Spire"
     },
     {
       "id": "vs-ai-voice",
       "employmentId": "vs",
-      "text": "Developed a pilot AI voice operator using streaming ASR, VAD/barge-in, an LLM, text-to-speech and CRM reporting.",
+      "text": "Built a pilot AI phone operator with streaming speech recognition (ASR), LLM dialogue and text-to-speech (TTS). A separate voice activity detector (VAD) stopped playback when callers interrupted. The operator logged call outcomes in the CRM.",
       "tags": [
         "ai",
         "realtime",
         "integration"
       ],
-      "stage": "pilot"
+      "x-technologies": [
+        "ASR",
+        "VAD",
+        "LLM",
+        "TTS"
+      ],
+      "stage": "pilot",
+      "x-product": "Spire"
+    },
+    {
+      "id": "vs-voice-evaluation",
+      "employmentId": "vs",
+      "text": "Adapted the voice assistant to the way two sales managers spoke with customers using sample calls and transcripts. Tested response time, tool selection and interruptions in trial conversations.",
+      "tags": [
+        "ai",
+        "testing",
+        "telephony"
+      ],
+      "x-technologies": [
+        "LLM",
+        "Tool calling"
+      ],
+      "stage": "pilot",
+      "x-product": "Spire"
     },
     {
       "id": "vs-telephony",
       "employmentId": "vs",
-      "text": "Integrated Asterisk/FreePBX into the CRM, linking calls to customers and providing interaction history, notes and a database-generated phone book.",
+      "text": "Integrated Asterisk and FreePBX with the CRM for SIP telephony. Automatically linked calls to customer records, added interaction histories and notes, and generated phone books from CRM data.",
       "tags": [
         "telephony",
         "integration",
         "crm"
-      ]
+      ],
+      "x-technologies": [
+        "SIP",
+        "Asterisk",
+        "FreePBX"
+      ],
+      "x-product": "Spire"
     },
     {
       "id": "vs-goip",
       "employmentId": "vs",
-      "text": "Connected GoIP gateways and SIM cards from different countries and configured routing with local numbers for customers in Germany and Russia.",
+      "text": "Linked phone systems using MikroTik equipment, GoIP gateways and SIM cards from several countries. Routed calls through local numbers for customers in Germany and Russia.",
       "tags": [
         "telephony",
         "infrastructure"
-      ]
+      ],
+      "x-technologies": [
+        "GoIP",
+        "MikroTik"
+      ],
+      "x-product": "Spire"
     },
     {
       "id": "vs-email",
       "employmentId": "vs",
-      "text": "Built templated email campaigns personalized with CRM data for marketing and reactivation.",
+      "text": "Built email campaigns for marketing and customer reactivation using templates personalized with CRM data.",
       "tags": [
         "automation",
         "crm"
-      ]
-    },
-    {
-      "id": "vs-assistant",
-      "employmentId": "vs",
-      "text": "Added a read-only AI assistant for customer search, interaction history analysis and email drafting.",
-      "tags": [
-        "ai",
-        "crm"
-      ]
+      ],
+      "x-technologies": [],
+      "x-product": "Spire"
     },
     {
       "id": "vs-infra",
       "employmentId": "vs",
-      "text": "Modernized infrastructure by retiring an obsolete PBX and redundant server, simplifying the network and replacing OpenVPN with WireGuard. More than halved infrastructure costs.",
+      "text": "Cut monthly infrastructure costs by more than 50% by consolidating servers, moving telephony from a legacy CentOS and Asterisk setup to Debian and FreePBX, retiring the old PBX and a redundant server, and replacing OpenVPN with WireGuard.",
       "tags": [
         "devops",
         "infrastructure",
         "cost-reduction"
+      ],
+      "x-technologies": [
+        "CentOS",
+        "Asterisk",
+        "Debian",
+        "FreePBX",
+        "OpenVPN",
+        "WireGuard"
       ],
       "metrics": {
         "costBefore": 7000,
         "costAfter": 3000,
         "currency": null,
         "billingPeriod": null
-      }
+      },
+      "reportedMetrics": {
+        "costReductionGreaterThanPercent": 50,
+        "billingPeriod": "monthly"
+      },
+      "x-product": "Spire"
     },
     {
       "id": "vs-operations",
       "employmentId": "vs",
-      "text": "Independently operated PostgreSQL, Redis, RabbitMQ, Elasticsearch, Docker, Linux, CI/CD, networking and integrations.",
+      "text": "Independently managed PostgreSQL, Redis, RabbitMQ and Elasticsearch in production, along with Docker, Linux servers, CI/CD pipelines, networking and service integrations.",
       "tags": [
         "devops",
         "backend",
         "operations"
-      ]
+      ],
+      "x-technologies": [
+        "PostgreSQL",
+        "Redis",
+        "RabbitMQ",
+        "Elasticsearch",
+        "Docker",
+        "Linux",
+        "CI/CD"
+      ],
+      "x-product": "Spire"
     },
     {
       "id": "big3-lead",
       "employmentId": "big3",
-      "text": "Led five developers, covering task estimation and allocation, performance reviews, mentoring and delivery of team tasks.",
+      "text": "Led five developers and took responsibility for frontend architecture, performance, code quality, engineering practices and delivery deadlines.",
       "tags": [
         "leadership",
         "mentoring",
         "delivery"
-      ]
+      ],
+      "x-technologies": [],
+      "x-rolePeriodIndex": 1
     },
     {
       "id": "big3-map",
       "employmentId": "big3",
-      "text": "Reduced rendering time for a map with 100,000 markers from 3.5 seconds to 200 ms by separating monolithic logic into independent layers.",
+      "text": "Split monolithic Leaflet rendering logic into independent layers. Cut rendering time for 100,000+ markers from 3.5 seconds to about 200 ms, a roughly 17× speedup.",
       "tags": [
         "frontend",
         "gis",
         "performance",
         "architecture"
       ],
+      "x-technologies": [
+        "Leaflet"
+      ],
       "metrics": {
         "markers": 100000,
         "beforeMs": 3500,
         "afterMs": 200
+      },
+      "x-rolePeriodIndex": 1
+    },
+    {
+      "id": "big3-map-profiling",
+      "employmentId": "big3",
+      "text": "Profiled the rendering code, optimized marker-type checks and replaced individual HTML elements for map points. Worked with up to 500,000 points in the dispatcher terminal and targeted 60 FPS.",
+      "tags": [
+        "gis",
+        "profiling",
+        "performance"
+      ],
+      "x-technologies": [
+        "HTML"
+      ],
+      "metrics": {
+        "peakPoints": 500000,
+        "targetFps": 60,
+        "fpsStatus": "target"
       }
     },
     {
       "id": "big3-cache",
       "employmentId": "big3",
-      "text": "Developed a Rust/WASM client-side cache in a browser worker with IndexedDB, adaptive batching, delta synchronization and local filtering.",
+      "text": "Built a Rust/WebAssembly cache in a Web Worker with IndexedDB, adaptive batching and delta synchronization. Moved processing of large static datasets to the browser and implemented Django-style filtering locally.",
       "tags": [
         "frontend",
         "rust",
         "wasm",
         "performance"
-      ]
+      ],
+      "x-technologies": [
+        "Rust",
+        "WebAssembly",
+        "Web Workers",
+        "IndexedDB"
+      ],
+      "x-rolePeriodIndex": 1
     },
     {
       "id": "big3-cpu",
       "employmentId": "big3",
-      "text": "Reduced average dashboard CPU utilization during database access from 120% to 80% under comparable workload through client-side caching and filtering.",
+      "text": "Reduced average CPU utilization during database access from 120% to 80% under comparable workloads through client-side caching and filtering. Internal monitoring showed a drop of 40 percentage points, or about 33%.",
       "tags": [
         "performance",
         "caching"
+      ],
+      "x-technologies": [
+        "Rust",
+        "WebAssembly",
+        "IndexedDB"
       ],
       "metrics": {
         "beforePercent": 120,
         "afterPercent": 80,
         "aggregation": "average",
         "conditions": "comparable workload",
-        "metric": "CPU utilization observed in dashboard during database access"
-      }
+        "metric": "CPU utilization observed in dashboard during database access",
+        "reductionPercentagePoints": 40,
+        "relativeReductionPercentRounded": 33
+      },
+      "x-rolePeriodIndex": 1
     },
     {
       "id": "big3-bugs",
       "employmentId": "big3",
-      "text": "Following the Terminal refactor, reported blocker and critical bugs decreased from 61 in H2 2024 to 27 in H1 2025.",
+      "text": "Reduced reported blocker and critical production defects by 56%, from 61 in H2 2024 to 27 in H1 2025, by isolating application domains and adding automated tests, documentation and CI checks.",
       "tags": [
         "quality",
         "architecture"
+      ],
+      "x-technologies": [
+        "Cypress",
+        "Jest",
+        "Compodoc",
+        "CI"
       ],
       "metrics": {
         "before": 61,
@@ -694,326 +1382,706 @@
         "severity": [
           "blocker",
           "critical"
-        ]
-      }
+        ],
+        "reductionPercentRounded": 56
+      },
+      "x-rolePeriodIndex": 1
     },
     {
-      "id": "big3-config",
+      "id": "big3-incidents",
       "employmentId": "big3",
-      "text": "Moved Terminal form configuration from hardcoded templates to an admin panel, saving an average of 2–3 hours per relevant task across development, testing, regression checks and deployment.",
+      "text": "Cut user-reported incidents by 50% by isolating application domains so changes in one area no longer broke adjacent features.",
       "tags": [
-        "frontend",
         "architecture",
-        "developer-productivity"
-      ]
+        "reliability"
+      ],
+      "x-technologies": [],
+      "metrics": {
+        "userReportedIncidentReductionPercent": 50
+      },
+      "x-rolePeriodIndex": 1
     },
     {
       "id": "big3-response",
       "employmentId": "big3",
-      "text": "Reduced Terminal response time from 3 seconds to 0.3 seconds in load testing.",
+      "text": "Cut Terminal UI response time by 90%, from 3 seconds to 0.3 seconds, in load tests of user workflows.",
       "tags": [
         "performance"
       ],
+      "x-technologies": [],
       "metrics": {
         "beforeMs": 3000,
         "afterMs": 300,
-        "scenario": "Terminal response in load testing"
+        "scenario": "Terminal response in load testing",
+        "reductionPercent": 90
       }
     },
     {
-      "id": "big3-signing",
+      "id": "big3-platform",
       "employmentId": "big3",
-      "text": "Worked with a colleague to modularize electronic signing, separating NCALayer and CryptoPro into provider integrations.",
-      "tags": [
-        "architecture",
-        "integration",
-        "electronic-signing"
-      ]
-    },
-    {
-      "id": "big3-geo",
-      "employmentId": "big3",
-      "text": "Unified geoservice APIs through a common integration layer supporting multiple providers.",
+      "text": "Developed an enterprise GIS platform for environmental operations and logistics covering 12 regions and at least 2,000 vehicles.",
       "tags": [
         "gis",
-        "integration",
-        "architecture"
-      ]
-    },
-    {
-      "id": "big3-trackers",
-      "employmentId": "big3",
-      "text": "Built tools for monitoring, adding and moderating vehicle trackers, with authorization, filters and tables.",
-      "tags": [
-        "frontend",
-        "gis"
-      ]
-    },
-    {
-      "id": "big3-mobile",
-      "employmentId": "big3",
-      "text": "Adapted a legacy application for mobile devices and tablets.",
-      "tags": [
-        "frontend",
-        "responsive",
-        "legacy"
-      ]
-    },
-    {
-      "id": "big3-documents",
-      "employmentId": "big3",
-      "text": "Extended document workflows with batch signing, reconciliation and bulk route transfers.",
-      "tags": [
-        "frontend",
-        "automation"
-      ]
-    },
-    {
-      "id": "big3-ui",
-      "employmentId": "big3",
-      "text": "Created a reusable component-based UI architecture configurable for different customers.",
-      "tags": [
-        "frontend",
-        "architecture"
-      ]
-    },
-    {
-      "id": "big3-analytics",
-      "employmentId": "big3",
-      "text": "Developed map-based visual analytics and contributed to Python/Django backend filtering and bug fixes.",
-      "tags": [
-        "gis",
-        "frontend",
-        "backend"
-      ]
-    },
-    {
-      "id": "big3-docs",
-      "employmentId": "big3",
-      "text": "Introduced project and code documentation for developers, analysts, implementation and QA teams.",
-      "tags": [
-        "documentation",
-        "leadership"
-      ]
+        "logistics"
+      ],
+      "x-technologies": [],
+      "metrics": {
+        "regions": 12,
+        "vehiclesLowerBound": 2000,
+        "scope": "whole_platform"
+      }
     },
     {
       "id": "big3-contract",
       "employmentId": "big3",
-      "text": "Contributed to frontend technical requirements and task planning for a contract in Kazakhstan.",
+      "text": "Helped secure a contract for a nationwide rollout in Kazakhstan by defining the frontend scope, breaking the work into tasks and assigning owners.",
       "tags": [
         "requirements",
         "leadership"
-      ]
+      ],
+      "x-technologies": []
+    },
+    {
+      "id": "big3-moscow-contract",
+      "employmentId": "big3",
+      "text": "Helped finalize a deployment contract with the Moscow Region government. A supervisor recognized this work as a significant contribution to securing the Moscow Region and Kazakhstan contracts.",
+      "tags": [
+        "leadership",
+        "requirements"
+      ],
+      "x-technologies": [],
+      "x-rolePeriodIndex": 1
+    },
+    {
+      "id": "big3-government-delivery",
+      "employmentId": "big3",
+      "text": "Led the team through on-time delivery of a government contract.",
+      "tags": [
+        "delivery",
+        "leadership"
+      ],
+      "x-technologies": [],
+      "x-rolePeriodIndex": 1
+    },
+    {
+      "id": "big3-early-delivery",
+      "employmentId": "big3",
+      "text": "Delivered key features two months ahead of schedule.",
+      "tags": [
+        "delivery"
+      ],
+      "x-technologies": [],
+      "metrics": {
+        "monthsAheadOfSchedule": 2
+      },
+      "x-rolePeriodIndex": 1
+    },
+    {
+      "id": "big3-config",
+      "employmentId": "big3",
+      "text": "Moved hardcoded Terminal form templates into an admin panel so analysts could edit them directly. Saved an average of 2–3 hours per change across frontend development, testing, regression checks and production deployment.",
+      "tags": [
+        "frontend",
+        "architecture",
+        "developer-productivity"
+      ],
+      "x-technologies": [],
+      "metrics": {
+        "hoursSavedPerTemplateChange": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "big3-terminal-tasks",
+      "employmentId": "big3",
+      "text": "Separated modules, removed hardcoded settings and simplified changes to standard forms in Terminal. A comparison of two tasks in the H1 2025 performance review showed a fourfold reduction in completion time (75%).",
+      "tags": [
+        "architecture",
+        "developer-productivity"
+      ],
+      "x-technologies": [],
+      "reportedMetrics": {
+        "metric": "Terminal task duration",
+        "reductionFactor": 4,
+        "scope": "Selected Terminal tasks compared in the author performance review using two task examples",
+        "basis": "author_reported_comparison",
+        "period": "2025-H1",
+        "reductionPercent": 75
+      },
+      "x-rolePeriodIndex": 1
+    },
+    {
+      "id": "big3-debugging",
+      "employmentId": "big3",
+      "text": "Saved 2–3 hours per bug fix by reorganizing code and configuration so developers could trace changes and identify regressions faster.",
+      "tags": [
+        "debugging",
+        "developer-productivity"
+      ],
+      "x-technologies": [],
+      "metrics": {
+        "hoursSavedPerBugFix": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "id": "big3-ui",
+      "employmentId": "big3",
+      "text": "Designed a reusable Angular component library with independent settings for each client, standardizing development across teams and speeding up feature delivery and customization.",
+      "tags": [
+        "frontend",
+        "architecture"
+      ],
+      "x-technologies": [
+        "Angular"
+      ],
+      "x-rolePeriodIndex": 1
+    },
+    {
+      "id": "big3-geo",
+      "employmentId": "big3",
+      "text": "Unified DaData and Yandex Geo API behind a common geospatial middleware layer, making it easier to integrate new providers and expand coverage to other countries.",
+      "tags": [
+        "gis",
+        "integration",
+        "architecture"
+      ],
+      "x-technologies": [
+        "DaData",
+        "Yandex Geo API"
+      ],
+      "x-rolePeriodIndex": 0
+    },
+    {
+      "id": "big3-signing",
+      "employmentId": "big3",
+      "text": "Worked with a colleague to separate NCALayer and CryptoPro into independent electronic signature modules, cutting integration time for subsequent providers to one third.",
+      "tags": [
+        "architecture",
+        "integration",
+        "electronic-signing"
+      ],
+      "x-technologies": [
+        "NCALayer",
+        "CryptoPro"
+      ],
+      "metrics": {
+        "integrationTimeReductionFactor": 3
+      },
+      "x-rolePeriodIndex": 1
+    },
+    {
+      "id": "big3-documents",
+      "employmentId": "big3",
+      "text": "Automated batch signing and bulk route transfers in the electronic document workflow and added document reconciliation.",
+      "tags": [
+        "frontend",
+        "automation"
+      ],
+      "x-technologies": [],
+      "x-rolePeriodIndex": 0
+    },
+    {
+      "id": "big3-trackers",
+      "employmentId": "big3",
+      "text": "Built an internal operator interface for registering and moderating vehicle trackers and monitoring vehicles in real time, with access controls, filters and tables.",
+      "tags": [
+        "frontend",
+        "gis"
+      ],
+      "x-technologies": [],
+      "x-rolePeriodIndex": 0
+    },
+    {
+      "id": "big3-tsp",
+      "employmentId": "big3",
+      "text": "Built the frontend for route optimization across 5,000+ stops using a traveling salesman problem (TSP) solver.",
+      "tags": [
+        "gis",
+        "routing",
+        "frontend"
+      ],
+      "x-technologies": [],
+      "metrics": {
+        "routePointLowerBound": 5000
+      }
+    },
+    {
+      "id": "big3-analytics",
+      "employmentId": "big3",
+      "text": "Built a map-based visual analytics module to help users make decisions faster.",
+      "tags": [
+        "gis",
+        "frontend",
+        "analytics"
+      ],
+      "x-technologies": [],
+      "x-rolePeriodIndex": 1
+    },
+    {
+      "id": "big3-backend",
+      "employmentId": "big3",
+      "text": "Implemented data filtering and fixed defects in the Python/Django backend.",
+      "tags": [
+        "backend",
+        "filtering"
+      ],
+      "x-technologies": [
+        "Python",
+        "Django"
+      ],
+      "x-rolePeriodIndex": 1
+    },
+    {
+      "id": "big3-mobile",
+      "employmentId": "big3",
+      "text": "Adapted the legacy application for smartphones and tablets, helping retain customers by preserving access to familiar features during the transition to the new system.",
+      "tags": [
+        "frontend",
+        "responsive",
+        "legacy"
+      ],
+      "x-technologies": [],
+      "x-rolePeriodIndex": 0
+    },
+    {
+      "id": "big3-localization",
+      "employmentId": "big3",
+      "text": "Built a localization system with a WYSIWYG editor.",
+      "tags": [
+        "localization",
+        "frontend"
+      ],
+      "x-technologies": []
+    },
+    {
+      "id": "big3-hiring",
+      "employmentId": "big3",
+      "text": "Took part in hiring developers, including technical interviews.",
+      "tags": [
+        "leadership",
+        "hiring"
+      ],
+      "x-technologies": [],
+      "x-rolePeriodIndex": 1
+    },
+    {
+      "id": "big3-mentoring",
+      "employmentId": "big3",
+      "text": "Onboarded and trained new developers, mentored five engineers and conducted performance reviews.",
+      "tags": [
+        "mentoring",
+        "leadership"
+      ],
+      "x-technologies": [],
+      "x-rolePeriodIndex": 1
+    },
+    {
+      "id": "big3-client-requirements",
+      "employmentId": "big3",
+      "text": "Worked directly with clients on calls to clarify technical requirements and agreed on scope with project managers and analysts.",
+      "tags": [
+        "requirements",
+        "communication"
+      ],
+      "x-technologies": [],
+      "x-rolePeriodIndex": 1
+    },
+    {
+      "id": "big3-planning",
+      "employmentId": "big3",
+      "text": "Translated client requirements into tasks, estimated and assigned work, and planned sprints around dependencies between frontend, backend and design teams.",
+      "tags": [
+        "leadership",
+        "planning"
+      ],
+      "x-technologies": [],
+      "x-rolePeriodIndex": 1
+    },
+    {
+      "id": "big3-incident-response",
+      "employmentId": "big3",
+      "text": "Helped investigate and resolve incidents as they arose.",
+      "tags": [
+        "incident-response",
+        "reliability"
+      ],
+      "x-technologies": []
+    },
+    {
+      "id": "big3-review",
+      "employmentId": "big3",
+      "text": "Introduced continuous peer review across the team so every developer reviewed everyone else’s code, including the team lead’s.",
+      "tags": [
+        "leadership",
+        "code-review"
+      ],
+      "x-technologies": [],
+      "x-rolePeriodIndex": 1
+    },
+    {
+      "id": "big3-feature-environment",
+      "employmentId": "big3",
+      "text": "Defined the capabilities and expected behavior of a feature testing environment and worked with DevOps to develop it.",
+      "tags": [
+        "devops",
+        "testing"
+      ],
+      "x-technologies": []
     },
     {
       "id": "big3-qa",
       "employmentId": "big3",
-      "text": "Promoted performance-focused development and helped define QA metrics.",
+      "text": "Made performance a development priority and worked with QA to define test scenarios, performance metrics and procedures for locating and fixing defects.",
       "tags": [
         "performance",
         "quality"
+      ],
+      "x-technologies": []
+    },
+    {
+      "id": "big3-testing",
+      "employmentId": "big3",
+      "text": "Introduced Cypress end-to-end tests, Jest unit tests and continuous integration checks to improve reliability.",
+      "tags": [
+        "testing",
+        "quality",
+        "ci"
+      ],
+      "x-technologies": [
+        "Cypress",
+        "Jest",
+        "CI"
+      ],
+      "x-rolePeriodIndex": 1
+    },
+    {
+      "id": "big3-docs",
+      "employmentId": "big3",
+      "text": "Created a project wiki and set technical documentation standards for developers, analysts, implementation specialists and QA engineers.",
+      "tags": [
+        "documentation",
+        "leadership"
+      ],
+      "x-technologies": []
+    },
+    {
+      "id": "big3-compodoc",
+      "employmentId": "big3",
+      "text": "Introduced Compodoc to generate code documentation and track documentation coverage.",
+      "tags": [
+        "documentation",
+        "automation"
+      ],
+      "x-technologies": [
+        "Compodoc"
       ]
     },
     {
       "id": "ros-dashboard",
       "employmentId": "rosbank",
-      "text": "Developed and delivered an MVP for a currency and stock market monitoring dashboard, enabling traders to use configurable layouts and workspaces.",
+      "text": "Delivered an MVP trading dashboard for monitoring exchange rates, stocks and market indices in real time.",
       "tags": [
         "frontend",
         "fintech"
-      ]
+      ],
+      "x-technologies": []
     },
     {
       "id": "ros-subscriptions",
       "employmentId": "rosbank",
-      "text": "Built a flexible subscription engine allowing users to create custom alerts based on user-defined formulas and triggers.",
+      "text": "Built an alert subscription system that let traders define and reuse formulas and triggers for each currency or index they tracked.",
       "tags": [
         "frontend",
         "realtime",
         "architecture"
-      ]
+      ],
+      "x-technologies": []
+    },
+    {
+      "id": "ros-scale",
+      "employmentId": "rosbank",
+      "text": "Designed the subscription system without a fixed limit on active subscriptions and kept the interface responsive under heavy data loads.",
+      "tags": [
+        "architecture",
+        "performance"
+      ],
+      "x-technologies": []
+    },
+    {
+      "id": "ros-layout",
+      "employmentId": "rosbank",
+      "text": "Built a drag-and-drop grid so traders could arrange dashboard widgets and choose which values to monitor in each workspace.",
+      "tags": [
+        "frontend",
+        "ui"
+      ],
+      "x-technologies": []
+    },
+    {
+      "id": "ros-customization",
+      "employmentId": "rosbank",
+      "text": "Made all interface elements configurable across the applications, including windows and menus. Users could personalize their tools and developers could implement changes faster.",
+      "tags": [
+        "frontend",
+        "ui"
+      ],
+      "x-technologies": []
     },
     {
       "id": "ros-config",
       "employmentId": "rosbank",
-      "text": "Engineered the core UI with modular, reusable components, setting the foundation for future feature expansion.",
+      "text": "Built the core interface from reusable Angular components so new features could share the same UI modules.",
       "tags": [
         "frontend",
         "ui"
+      ],
+      "x-technologies": [
+        "Angular"
       ]
     },
     {
       "id": "smart-ownership",
       "employmentId": "smartdeal",
-      "text": "Owned the frontend of the entire product as its sole frontend developer.",
+      "text": "Built and delivered the entire Angular interface for Triangular Deal as the project’s sole frontend engineer.",
       "tags": [
         "frontend",
         "ownership"
-      ]
+      ],
+      "x-technologies": [
+        "Angular"
+      ],
+      "x-product": "Triangular Deal"
     },
     {
       "id": "smart-generation",
       "employmentId": "smartdeal",
-      "text": "Built document generation for real estate transactions with 17 document types and customizable templates.",
+      "text": "Automated document generation for mortgage and other real estate transactions, covering 17 standard document types for deals with developers and clients.",
       "tags": [
         "frontend",
         "automation"
-      ]
+      ],
+      "x-technologies": [],
+      "metrics": {
+        "standardDocumentTypes": 17,
+        "customTemplates": true
+      }
+    },
+    {
+      "id": "smart-templates",
+      "employmentId": "smartdeal",
+      "text": "Added customizable templates so users could generate documents for transaction scenarios beyond the standard set.",
+      "tags": [
+        "automation",
+        "frontend"
+      ],
+      "x-technologies": []
     },
     {
       "id": "smart-signing",
       "employmentId": "smartdeal",
-      "text": "Implemented SMS-based electronic signing.",
+      "text": "Implemented simple electronic signatures using SMS verification. When a party entered the code in the application, the document was signed automatically, reducing signing time to minutes.",
       "tags": [
         "integration",
         "electronic-signing"
-      ]
+      ],
+      "x-technologies": [
+        "SMS"
+      ],
+      "x-signatureMethod": "Simple electronic signature (ПЭП) with an SMS code"
     },
     {
       "id": "smart-monitoring",
       "employmentId": "smartdeal",
-      "text": "Implemented application status monitoring and data updates.",
+      "text": "Implemented real-time tracking of transaction applications to keep their status and related data up to date.",
       "tags": [
         "frontend"
-      ]
+      ],
+      "x-technologies": []
     },
     {
       "id": "smart-acquisition",
       "employmentId": "smartdeal",
-      "text": "Worked on a product subsequently acquired by CIAN and PSB.",
+      "text": "Worked on a real estate transaction product that CIAN and PSB later acquired.",
       "tags": [
         "product"
       ],
+      "x-technologies": [],
       "scope": "product_history_not_individual_causation"
     },
     {
       "id": "civic-mvp",
       "employmentId": "civic",
-      "text": "Built an MVP in three days with an interactive map, voting and feedback; deployed ASP.NET Core, MS SQL and Angular/Ionic, then handed the system to the customer for launch.",
+      "text": "Independently built the mobile GIS app and backend for the Rodina Resheniy civic campaign in the Komi Republic in three days. The MVP included an interactive map, voting and feedback.",
       "tags": [
         "fullstack",
         "gis",
         "delivery"
-      ]
+      ],
+      "x-technologies": [
+        "Angular",
+        "Ionic",
+        "ASP.NET Core",
+        "Microsoft SQL Server"
+      ],
+      "metrics": {
+        "daysToMvp": 3
+      },
+      "x-product": "Rodina Resheniy"
+    },
+    {
+      "id": "civic-deployment",
+      "employmentId": "civic",
+      "text": "Deployed the Rodina Resheniy system built with Angular, Ionic, ASP.NET Core and SQL Server on Windows Server without containers and handed it over to the client for launch.",
+      "tags": [
+        "devops",
+        "delivery"
+      ],
+      "x-technologies": [
+        "Angular",
+        "Ionic",
+        "ASP.NET Core",
+        "Microsoft SQL Server",
+        "Windows Server"
+      ],
+      "x-product": "Rodina Resheniy"
+    },
+    {
+      "id": "civic-hcs",
+      "employmentId": "civic",
+      "text": "Built a messaging and ticketing system where residents could contact their property management company and staff could process incoming service requests.",
+      "tags": [
+        "fullstack",
+        "messaging"
+      ],
+      "x-technologies": [],
+      "x-product": "Resident services"
+    },
+    {
+      "id": "civic-hcs-apps",
+      "employmentId": "civic",
+      "text": "Delivered an Ionic mobile app for residents, an Angular web interface for support staff and an ASP.NET Core backend for the property management platform.",
+      "tags": [
+        "mobile",
+        "backend",
+        "frontend"
+      ],
+      "x-technologies": [
+        "Ionic",
+        "Angular",
+        "ASP.NET Core"
+      ],
+      "x-product": "Resident services"
     },
     {
       "id": "etai-anatomy",
       "employmentId": "etai",
-      "text": "Built interactive SVG anatomy maps with predefined regions and medical labels, replacing manual drawing and labeling by clinicians.",
+      "text": "Built an interactive SVG anatomy map for biopsy orders in Physician’s Solution® EMR/EHR. Clinicians selected a precise anatomical site to insert its medical name into the order, replacing manual drawing and labeling.",
       "tags": [
         "frontend",
         "svg",
         "healthcare"
-      ]
+      ],
+      "x-technologies": [
+        "SVG"
+      ],
+      "reportedMetrics": {
+        "timeReductionPercent": 50,
+        "sourceWording": "biopsy procedure time",
+        "measurementScope": "Exact stage of the workflow not specified in Profile.pdf",
+        "status": "scope_to_confirm"
+      },
+      "x-product": "Physician’s Solution® EMR/EHR"
     },
     {
       "id": "etai-scanning",
       "employmentId": "etai",
-      "text": "Developed a C# scanning service on .NET Framework 4.5: a WebSocket devices command listed scanners, while scan with a device ID returned a base64 image to the browser.",
+      "text": "Built a local C# service with ASP.NET and .NET Framework 4.5 so clinicians could scan documents from IE6 on Windows XP. Over WebSocket, the devices command listed scanners and the scan command accepted a device ID and returned a Base64 image to the browser.",
       "tags": [
         "backend",
         "integration",
         "healthcare"
-      ]
+      ],
+      "x-technologies": [
+        "C#",
+        "ASP.NET",
+        ".NET Framework 4.5",
+        "WebSocket",
+        "Internet Explorer 6",
+        "Windows XP"
+      ],
+      "x-product": "Physician’s Solution® EMR/EHR"
     },
     {
       "id": "etai-data",
       "employmentId": "etai",
-      "text": "Developed SQL scripts for updating medication data and ICD-10/ICD-11 classifications.",
+      "text": "Wrote SQL scripts to migrate medication and ICD-11 data. Automated updates to medication records and ICD-10 and ICD-11 classifications in an EMR system in development since 2003.",
       "tags": [
         "sql",
         "data",
         "healthcare"
-      ]
+      ],
+      "x-technologies": [
+        "SQL"
+      ],
+      "x-product": "Physician’s Solution® EMR/EHR"
+    },
+    {
+      "id": "etai-ux",
+      "employmentId": "etai",
+      "text": "Implemented more than 20 UI and UX improvements in the EMR system based on feedback from physicians.",
+      "tags": [
+        "ux",
+        "healthcare"
+      ],
+      "x-technologies": [],
+      "metrics": {
+        "improvementsMoreThan": 20
+      },
+      "x-product": "Physician’s Solution® EMR/EHR"
     },
     {
       "id": "etai-etime",
       "employmentId": "etai",
-      "text": "Built the eTIME frontend from scratch, including registration, boards, tasks, comments, profiles and workspaces.",
+      "text": "Built the Angular frontend for eTIME, a project management application, from scratch. Implemented registration, user profiles, company workspaces, boards, tasks and comments.",
       "tags": [
         "frontend",
         "saas"
-      ]
+      ],
+      "x-technologies": [
+        "Angular"
+      ],
+      "x-product": "eTIME"
     },
     {
       "id": "etai-sync",
       "employmentId": "etai",
-      "text": "Implemented task update synchronization through WebSocket/SignalR and workspace onboarding through email invitations.",
+      "text": "Integrated the eTIME frontend with a SignalR backend over WebSocket to synchronize task statuses and other updates across users in real time.",
       "tags": [
         "realtime",
         "integration",
         "saas"
-      ]
+      ],
+      "x-technologies": [
+        "WebSocket",
+        "SignalR"
+      ],
+      "x-product": "eTIME"
     },
     {
-      "id": "vs-platform-ownership",
-      "employmentId": "vs",
-      "text": "Acted as the sole technical owner, designing and building the 'Spairtech' B2B platform from the ground up, replacing fragmented legacy systems and manual Excel workflows."
-    },
-    {
-      "id": "vs-crm-catalog",
-      "employmentId": "vs",
-      "text": "Developed a full-stack CRM and public-facing e-commerce catalog using React, Next.js, NestJS, and Elasticsearch, including product search across 550,000 SKUs, customer management, orders, SIP telephony, and marketing campaigns (email and calls)."
-    },
-    {
-      "id": "vs-ai-systems",
-      "employmentId": "vs",
-      "text": "Built three AI systems: a knowledge-base-driven assistant helping managers use and configure the platform, including forms, dashboards, and company settings; AI crawlers combining public web research with internal database data to propose or apply product card updates; and a pilot voice AI operator integrating streaming speech recognition, interruption handling, LLM-driven dialogue, speech synthesis, and CRM reporting."
-    },
-    {
-      "id": "vs-infrastructure-overhaul",
-      "employmentId": "vs",
-      "text": "Overhauled the company's infrastructure: decommissioned a legacy PBX, consolidated servers, and replaced OpenVPN with WireGuard, cutting monthly infrastructure costs by over 50%."
-    },
-    {
-      "id": "big3-leadership-rewrite",
-      "employmentId": "big3",
-      "text": "Promoted to Lead Frontend Engineer, mentoring and managing a team of 5 developers through performance reviews, task allocation, and code quality leadership."
-    },
-    {
-      "id": "big3-performance-quality-rewrite",
-      "employmentId": "big3",
-      "text": "Drastically improved GIS platform performance by re-architecting the map rendering logic, cutting the display time for 100,000+ markers from 3.5 seconds to under 200ms, and cut regression and progression critical bugs by over 55% (from 61 in Q4 2024 to 27 in Q1 2025) in the following six months."
-    },
-    {
-      "id": "big3-cache-cpu-rewrite",
-      "employmentId": "big3",
-      "text": "Developed a client-side cache using Rust/WASM and IndexedDB, which reduced dashboard CPU usage from 120% to 80%."
-    },
-    {
-      "id": "big3-ui-geo-rewrite",
-      "employmentId": "big3",
-      "text": "Architected and built a reusable, component-based UI system and a unified integration layer for geoservice APIs, standardizing development and accelerating feature delivery across teams."
-    },
-    {
-      "id": "big3-forms-rewrite",
-      "employmentId": "big3",
-      "text": "Eliminated a major development bottleneck by replacing hardcoded form configurations with a dynamic admin panel, saving an estimated 2-3 hours of dev and QA time per task."
-    },
-    {
-      "id": "big3-testing-documentation",
-      "employmentId": "big3",
-      "text": "Added E2E testing with Cypress, unit testing with Jest, and JSDoc documentation with coverage percentage checks to prevent regressions.",
+      "id": "etai-invitations",
+      "employmentId": "etai",
+      "text": "Introduced one-click email invitations that let new users join their company’s eTIME workspace without registering first.",
       "tags": [
-        "testing",
-        "documentation",
-        "quality"
-      ]
-    },
-    {
-      "id": "smart-ownership-acquisition",
-      "employmentId": "smartdeal",
-      "text": "As the sole frontend developer, owned the entire user-facing application for a real estate transaction platform, which was later acquired by industry leaders CIAN and PSB."
-    },
-    {
-      "id": "smart-generation-rewrite",
-      "employmentId": "smartdeal",
-      "text": "Built a dynamic document generation system supporting 17+ document types with customizable templates, automating a critical part of the transaction workflow."
-    },
-    {
-      "id": "smart-signing-tracking",
-      "employmentId": "smartdeal",
-      "text": "Implemented SMS-based electronic signing and real-time application status tracking, significantly improving user experience and transaction speed."
+        "onboarding",
+        "saas"
+      ],
+      "x-technologies": [],
+      "x-product": "eTIME"
     }
   ],
   "x-preferences": {
@@ -1023,35 +2091,63 @@
     "contactMethods": [
       "email"
     ],
-    "omitEmploymentTypes": true
+    "omitEmploymentTypes": true,
+    "compensation": {
+      "monthly": 3500,
+      "hourly": 25,
+      "currency": "USD"
+    },
+    "x-businessTravel": false,
+    "x-commute": "no_preference"
   },
+  "x-skillsSource": "Self-assessment",
   "x-localizations": {
     "ru": {
       "basics": {
         "name": "Игорь Рыбаков",
-        "label": "Senior Fullstack Engineer / Tech Lead (TypeScript, React, Node.js)",
-        "summary": "Senior Fullstack Engineer и технический лидер с 8+ годами опыта разработки B2B-платформ и руководства командой из 5 разработчиков. Спроектировал и запустил Spairtech полного цикла на TypeScript, React, Next.js, NestJS, PostgreSQL, Elasticsearch, Docker и CI/CD, включая поиск по каталогу из 550 000 товаров. Переработал архитектуру enterprise ГИС-платформы: сократил время отрисовки 100 000+ объектов с 3,5 секунды до 200 мс, а число критических production-ошибок — на 55%.",
+        "label": "Senior Product Engineer / Tech Lead",
+        "summary": "Продуктовый инженер и технический руководитель с опытом более 8 лет в корпоративных ГИС, B2B SaaS и электронной коммерции. Руководил пятью разработчиками и ускорил отрисовку карты со 100 000 и более маркеров с 3,5 секунды до 200 мс. Число зарегистрированных критических и блокирующих ошибок снизилось с 61 до 27 (на 56%). Самостоятельно построил и сопровождал платформу Spire с поиском по каталогу из 550 000 и более товаров. Через полгода платформа приносила €10 000 в месяц по договорам.",
         "location": {
-          "city": "Калининград"
-        }
+          "city": ""
+        },
+        "about": [
+          "Я Игорь Рыбаков, инженер-программист.",
+          "Более 8 лет занимаюсь коммерческой разработкой на TypeScript и JavaScript. Работаю с фронтендом и бэкендом, предпочитаю фронтенд.",
+          "Для веб-приложений использую Angular, React и RxJS. Когда важна производительность, пишу на Rust и WebAssembly.",
+          "Веду продукты от концепции и проектирования архитектуры до разработки, тестирования, выпуска и эксплуатации. Работаю напрямую с заказчиками и внутренними командами, модернизирую устаревшие системы, обучаю инженеров и продолжаю писать код.",
+          "Работал в стартапах и крупных компаниях над продуктами для промышленной торговли (Spairtech), экологии (А.ПРО), здравоохранения (MDCharts), банковского сектора и недвижимости.",
+          "Эксплуатировал критичные сервисы с нагрузкой от миллиона запросов в секунду, гигабайтными объёмами данных и требованием доступности 99,99%. При внедрении изменений учитываю доступность сервисов и сохранность данных.",
+          "Разработал на Django сервис переводов для модульного приложения. Реализовал проверку дубликатов, хранение и выдачу переводов, а также массовый импорт из JSON при развёртывании новых серверов.",
+          "Моя любимая игра — «Вангеры»."
+        ],
+        "specializations": [
+          "Программист-разработчик",
+          "Руководитель группы разработки",
+          "Системный инженер"
+        ]
       },
       "work": {
         "vs": {
           "name": "VS Industrie GmbH",
-          "position": "Fullstack-разработчик / Technical Owner",
-          "summary": "Самостоятельная разработка и эксплуатация технической платформы Spairtech для дистрибьютора промышленного оборудования. Work type: Freelance",
-          "historyNote": "Сотрудничество началось с вечернего фриланса параллельно основной работе."
+          "position": "Продуктовый инженер и технический руководитель",
+          "summary": "Отвечал за Spire, CRM и B2B-платформу дистрибьютора промышленного оборудования Spairtech, от проектирования до эксплуатации.",
+          "historyNote": "Начал разрабатывать Spire по вечерам на фрилансе параллельно основной работе. Развил проект в отдельный продукт вместе с компанией-партнёром.",
+          "location": "Берлин, Германия",
+          "tips": [
+            "Разработал и сопровождал Spire от витрины на React до бэкенда на NestJS и инфраструктуры.",
+            "Внедрил ИИ в управление каталогом, процессы CRM и телефонию."
+          ]
         },
         "big3": {
-          "name": "Большая Тройка / A.PRO",
-          "position": "Senior → Lead Frontend-разработчик",
-          "summary": "Разработка и развитие enterprise-платформы ГИС для экологии и логистики.",
+          "name": "Большая Тройка / А.ПРО",
+          "position": "Старший фронтенд-разработчик → руководитель команды фронтенда",
+          "summary": "Разрабатывал терминал диспетчера корпоративной ГИС для вывоза отходов и транспортной логистики. Вырос из старшего разработчика до руководителя команды фронтенда.",
           "rolePeriods": [
             {
-              "position": "Senior Frontend-разработчик"
+              "position": "Старший фронтенд-разработчик"
             },
             {
-              "position": "Lead Frontend-разработчик"
+              "position": "Руководитель команды фронтенда"
             }
           ],
           "employerPeriods": [
@@ -1059,118 +2155,181 @@
               "name": "Большая Тройка"
             },
             {
-              "name": "A.PRO"
+              "name": "А.ПРО"
             }
           ],
-          "transferNote": "В августе 2025 переведён в A.PRO, дочернюю компанию Большой Тройки и РЭО."
+          "transferNote": "В августе 2025 года перешёл в А.ПРО, дочернюю компанию Большой Тройки и РЭО.",
+          "location": "Москва, Россия",
+          "tips": [
+            "Ускорил отрисовку 100 000 и более маркеров до 200 мс.",
+            "Руководил пятью разработчиками и занимался их наставничеством."
+          ]
         },
         "rosbank": {
-          "name": "Societe Generale",
-          "position": "Senior Frontend-разработчик",
-          "summary": "MVP дашборда мониторинга валют и фондовых индексов.",
-          "startDatePrecision": "Начало на границе июля и августа 2021; месяц нормализован к июлю."
+          "name": "Росбанк (группа Société Générale)",
+          "position": "Старший фронтенд-разработчик",
+          "summary": "Разработал настраиваемый дашборд для наблюдения за финансовыми рынками в реальном времени.",
+          "startDatePrecision": "Начало на границе июля и августа 2021; месяц нормализован к июлю.",
+          "location": "Москва, Россия",
+          "tips": [
+            "Разработал дашборд для трейдеров с обновлением данных в реальном времени.",
+            "Создал переиспользуемые компоненты Angular и настраиваемые рабочие пространства."
+          ]
         },
         "smartdeal": {
           "name": "SmartDeal",
-          "position": "Единственный Frontend-разработчик",
-          "summary": "Разработка frontend продукта для автоматизации сделок с недвижимостью."
+          "position": "Старший фронтенд-разработчик",
+          "summary": "Разрабатывал фронтенд для сделок с недвижимостью, включая проект «Трёхсторонняя сделка», формирование документов и электронную подпись.",
+          "location": "Москва, Россия",
+          "tips": [
+            "Отвечал за фронтенд «Трёхсторонней сделки».",
+            "Автоматизировал формирование документов и подписание по SMS."
+          ]
         },
         "civic": {
           "name": "Фриланс",
-          "position": "Fullstack-разработчик",
-          "summary": "MVP приложения с интерактивной картой для общественной кампании в Республике Коми."
+          "position": "Продуктовый инженер (фулстек-разработка)",
+          "summary": "Реализовал два проекта — мобильное ГИС-приложение «Родина решений» для Республики Коми и платформу взаимодействия жильцов с управляющей компанией.",
+          "location": "Санкт-Петербург, Россия",
+          "tips": [
+            "За три дня создал MVP мобильной ГИС с голосованием и обратной связью.",
+            "Разработал приложение жильца, интерфейс поддержки и бэкенд для ЖКХ."
+          ]
         },
         "etai": {
           "name": "ETAI",
-          "position": "Fullstack-разработчик",
-          "summary": "Развитие медицинской EMR/EHR-платформы и разработка eTIME, системы управления проектами."
+          "position": "Продуктовый инженер (фулстек-разработка)",
+          "summary": "Разрабатывал модули для медицинской системы Physician’s Solution® EMR/EHR (MDCharts / UniEHR) и создал клиентскую часть системы управления проектами eTIME.",
+          "location": "Смоленск, Россия",
+          "tips": [
+            "Разработал анатомическую карту, сканирование документов и обновление медицинских данных.",
+            "Реализовал синхронизацию eTIME через WebSocket и SignalR."
+          ]
+        }
+      },
+      "volunteer": {
+        "proactivity-runet-2026": {
+          "organization": "Proactivity Group",
+          "position": "Эксперт и член жюри «Рейтинга Рунета 2026»",
+          "location": "Россия",
+          "highlights": [
+            "Оценивал сайты в категориях «Культура, искусство и общество», «Адаптивный дизайн», «Одностраничные сайты и лендинги», а также мобильные приложения."
+          ]
         }
       },
       "facts": {
-        "vs-crm": "Спроектировал и разработал CRM с нуля, объединив клиентов, заказы, каталог, коммуникации, телефонию и рассылки; заменил legacy-систему и разрозненный учёт в Excel.",
-        "vs-catalog": "Разработал и запустил B2B-сайт и каталог: frontend, backend, модель данных, поиск, SEO, интеграция с CRM и развёртывание.",
-        "vs-ai-catalog": "Построил агентную AI-систему генерации карточек товаров из технической документации.",
-        "vs-ai-voice": "Разработал пилот голосового AI-оператора с потоковым ASR, VAD/barge-in, LLM, синтезом речи и передачей результатов в CRM.",
-        "vs-telephony": "Интегрировал Asterisk/FreePBX в CRM: автоматическая привязка звонков к клиентам, история взаимодействий, заметки и телефонная книга из базы.",
-        "vs-goip": "Подключил GoIP-шлюзы и SIM-карты разных стран, настроил маршрутизацию с локальными номерами для клиентов в Германии и России.",
-        "vs-email": "Разработал email-кампании с шаблонами и персонализацией по данным CRM для маркетинговых и реактивационных рассылок.",
-        "vs-assistant": "Добавил read-only AI-ассистента для поиска по клиентской базе, анализа истории взаимодействий и подготовки писем.",
-        "vs-infra": "Модернизировал инфраструктуру: вывел из эксплуатации устаревшую АТС и лишний сервер, упростил сеть, заменил OpenVPN на WireGuard. Расходы сократились более чем вдвое.",
-        "vs-operations": "Самостоятельно сопровождал PostgreSQL, Redis, RabbitMQ, Elasticsearch, Docker, Linux, CI/CD, сеть и интеграции.",
-        "big3-lead": "Руководил пятью разработчиками: оценивал и распределял задачи, проводил performance review, занимался менторингом и отвечал за delivery задач команды.",
-        "big3-map": "Ускорил рендеринг карты со 100 000 маркеров с 3,5 с до 200 мс, разделив монолитную логику на самостоятельные слои.",
-        "big3-cache": "Разработал клиентский кэш на Rust/WASM в браузерном worker: IndexedDB, адаптивная пакетная загрузка, дельта-синхронизация и локальная фильтрация.",
-        "big3-cpu": "Снизил среднюю CPU-нагрузку по дашборду при обращениях к БД со 120% до 80% при сопоставимой нагрузке за счёт клиентского кэширования и фильтрации.",
-        "big3-bugs": "После рефакторинга Терминала число зарегистрированных блокирующих и критических багов снизилось с 61 во втором полугодии 2024 до 27 в первом полугодии 2025.",
-        "big3-config": "Перенёс настройку форм Терминала из хардкода в административную панель, сократив цикл соответствующих задач в среднем на 2–3 часа, включая разработку, тестирование, регресс и выкладку.",
-        "big3-response": "Сократил время отклика Терминала с 3 до 0,3 секунды по результатам нагрузочного тестирования.",
-        "big3-signing": "Совместно с коллегой перевёл электронное подписание на модульную архитектуру, выделив NCALayer и CryptoPro в отдельные интеграции.",
-        "big3-geo": "Унифицировал API геосервисов, создав общий слой интеграции для подключения разных провайдеров.",
-        "big3-trackers": "Разработал инструменты мониторинга, добавления и модерации трекеров транспорта с авторизацией, фильтрами и таблицами.",
-        "big3-mobile": "Адаптировал legacy-приложение для мобильных устройств и планшетов.",
-        "big3-documents": "Доработал электронный документооборот: массовое подписание, сверка и массовые переносы маршрутов.",
-        "big3-ui": "Создал переиспользуемую компонентную UI-архитектуру с настройками под разных клиентов.",
-        "big3-analytics": "Разработал функциональность визуального анализа данных на карте и участвовал в backend-доработках на Python/Django: фильтры и исправление ошибок.",
-        "big3-docs": "Внедрил документацию проекта и кода для разработчиков, аналитиков, внедрения и тестирования.",
-        "big3-contract": "Участвовал в проработке технических требований и задач frontend в рамках контракта с Казахстаном.",
-        "big3-qa": "Внедрял подход с приоритетом производительности и помогал определять метрики для QA.",
-        "ros-dashboard": "Разработал и выпустил MVP дашборда мониторинга валют и фондовых индексов, предоставив трейдерам настраиваемые компоновки и рабочие пространства.",
-        "ros-subscriptions": "Разработал гибкий механизм подписок, позволяющий пользователям создавать собственные уведомления на основе задаваемых ими формул и триггеров.",
-        "ros-config": "Разработал основу интерфейса с модульными переиспользуемыми компонентами, заложив фундамент для дальнейшего расширения функциональности.",
-        "smart-ownership": "Отвечал за frontend всего продукта как единственный frontend-разработчик.",
-        "smart-generation": "Разработал генерацию документов для сделок с недвижимостью: 17 типов и настраиваемые шаблоны.",
-        "smart-signing": "Внедрил простую электронную подпись с подтверждением по SMS.",
-        "smart-monitoring": "Реализовал мониторинг заявок и актуализацию данных.",
-        "smart-acquisition": "Работал над продуктом, который впоследствии приобрели ЦИАН и ПСБ.",
-        "civic-mvp": "За три дня разработал MVP с интерактивной картой, голосованием и обратной связью; поднял ASP.NET Core, MS SQL и Angular/Ionic и передал систему заказчику для самостоятельного запуска.",
-        "etai-anatomy": "Разработал интерактивные SVG-карты анатомии с размеченными зонами и медицинскими названиями, заменив ручное рисование и ввод обозначений врачом.",
-        "etai-scanning": "Разработал C#-сервис сканирования на .NET Framework 4.5: WebSocket-команда devices возвращала устройства, scan с ID устройства — изображение в base64 для браузера.",
-        "etai-data": "Разработал SQL-скрипты обновления данных о лекарствах и классификаторов МКБ-10/МКБ-11.",
-        "etai-etime": "Разработал frontend eTIME с нуля: регистрация, доски, задачи, комментарии, профили и рабочие пространства.",
-        "etai-sync": "Реализовал синхронизацию изменений задач через WebSocket/SignalR и подключение пользователей к рабочему пространству по email-приглашению.",
-        "vs-platform-ownership": "Как единственный технический специалист спроектировал и разработал B2B-платформу Spairtech с нуля, заменив разрозненные legacy-системы и ручной учёт в Excel.",
-        "vs-crm-catalog": "Разработал fullstack CRM и публичный e-commerce-каталог на React, Next.js, NestJS и Elasticsearch: поиск по 550 000 товаров, управление клиентами и заказами, SIP-телефония и маркетинговые кампании (email и звонки).",
-        "vs-ai-systems": "Разработал три AI-системы: ассистента на основе базы знаний, помогавшего менеджерам работать с платформой и настраивать формы, дашборды и компании; AI-краулеры, объединявшие исследование открытого интернета с данными внутренней БД для предложения или внесения изменений в карточки товаров; и пилот голосового AI-оператора с потоковым распознаванием речи, обработкой перебиваний, диалогом на основе LLM, синтезом речи и передачей результатов в CRM.",
-        "vs-infrastructure-overhaul": "Модернизировал инфраструктуру компании: вывел из эксплуатации устаревшую АТС, консолидировал серверы и заменил OpenVPN на WireGuard, сократив ежемесячные инфраструктурные расходы более чем на 50%.",
-        "big3-leadership-rewrite": "Повышен до Lead Frontend Engineer; руководил командой из 5 разработчиков, занимался наставничеством, оценкой результатов работы, распределением задач и обеспечением качества кода.",
-        "big3-performance-quality-rewrite": "Существенно повысил производительность ГИС-платформы, переработав архитектуру отрисовки карты: сократил время отображения более 100 000 маркеров с 3,5 секунды до менее 200 мс, а также сократил количество критических ошибок регрессии и нового функционала более чем на 55% (с 61 в IV квартале 2024 года до 27 в I квартале 2025 года) в течение последующих шести месяцев.",
-        "big3-cache-cpu-rewrite": "Разработал клиентский кэш на Rust/WASM и IndexedDB, снизив загрузку CPU дашбордом со 120% до 80%.",
-        "big3-ui-geo-rewrite": "Спроектировал и разработал переиспользуемую компонентную UI-систему и единый слой интеграции API геосервисов, стандартизировав разработку и ускорив выпуск функциональности в командах.",
-        "big3-forms-rewrite": "Устранил существенное узкое место разработки, заменив конфигурации форм в коде динамической административной панелью, что экономило примерно 2–3 часа разработки и QA на задачу.",
-        "big3-testing-documentation": "Добавил E2E-тестирование с Cypress, unit-тестирование с Jest и документацию JSDoc с проверкой процентного покрытия для предотвращения ошибок регресса.",
-        "smart-ownership-acquisition": "Как единственный frontend-разработчик отвечал за всё пользовательское приложение платформы сделок с недвижимостью, которую впоследствии приобрели лидеры отрасли ЦИАН и ПСБ.",
-        "smart-generation-rewrite": "Разработал динамическую систему генерации документов с поддержкой более 17 типов документов и настраиваемыми шаблонами, автоматизировав ключевой этап проведения сделок.",
-        "smart-signing-tracking": "Реализовал электронное подписание через SMS и отслеживание статусов заявок в реальном времени, значительно улучшив пользовательский опыт и ускорив проведение сделок."
+        "vs-platform-ownership": "С нуля спроектировал и разработал Spire, B2B-платформу дистрибьютора промышленного оборудования Spairtech. Как единственный технический владелец отвечал за архитектуру, разработку, инфраструктуру, развёртывание, эксплуатацию и развитие продукта.",
+        "vs-revenue": "Запустил Spire. Через полгода платформа стала приносить владельцу бизнеса €10 000 в месяц по рамочным и прямым договорам.",
+        "vs-crm": "Разработал с нуля CRM взамен устаревшего ПО и разрозненных таблиц Excel. Объединил клиентскую базу, заказы, каталог, переписку, историю звонков, маркетинговые рассылки и обзвоны.",
+        "vs-workflows": "Создал движок, в котором менеджеры могли настраивать рассылки, планировать звонки и массово обрабатывать номенклатуру и техническую документацию.",
+        "vs-catalog": "Запустил публичный B2B-сайт и настроил в Elasticsearch поиск по каталогу из 550 000+ товаров. Написал клиентскую часть на React и Next.js, серверную на NestJS, спроектировал модель данных в PostgreSQL и связал каталог с CRM.",
+        "vs-ai-catalog": "Разработал систему на Elasticsearch, LLM и RAG, в которой ИИ-агенты извлекали и структурировали характеристики с сайтов поставщиков и из технических PDF, а затем формировали карточки товаров без ручного ввода.",
+        "vs-catalog-validation": "Использовал две модели для проверки характеристик по технической документации и сопоставления разных названий одной детали у поставщика и во внутренней базе.",
+        "vs-ai-crawlers": "Разработал ИИ-краулеры, которые сопоставляли сведения из открытых интернет-источников с записями внутренней базы данных и обновляли карточки товаров.",
+        "vs-seo": "Увеличил долю заполненных и проиндексированных карточек каталога с 10% до 78% за счёт автоматической генерации материалов для SEO. Полная карточка содержала название, артикул, описание, характеристики, изображение, ответы на частые вопросы и сопутствующие товары.",
+        "vs-search-visibility": "Вывел сайт на первую страницу поисковой выдачи Google в России. ChatGPT также начал рекомендовать Spairtech как поставщика и давать прямые ссылки на сайт.",
+        "vs-automation": "Сократил объём ручной работы менеджеров по продажам и маркетингу примерно на 70%. Встроил LLM в их рабочие процессы и автоматизировал наполнение каталога и типовые операции с данными клиентов и товаров.",
+        "vs-onboarding": "Автоматизировал обучение новых менеджеров работе с платформой. Разработал ИИ-ассистента, который по материалам базы знаний объяснял работу с формами, дашбордами и настройками компаний.",
+        "vs-assistant": "Добавил в CRM ИИ-ассистента с доступом только на чтение. Он находил клиентов в базе, анализировал историю взаимодействий и готовил персональные письма.",
+        "vs-ai-voice": "Разработал пилотного ИИ-оператора с потоковым распознаванием речи, диалогом на базе LLM и синтезом речи. Отдельная модель VAD останавливала ответ, когда собеседник перебивал. Итоги звонка попадали в CRM.",
+        "vs-voice-evaluation": "Адаптировал голосового ассистента к манере общения двух менеджеров с клиентами по записям и расшифровкам звонков. В тестовых разговорах проверял задержку ответа, выбор инструментов и реакцию на перебивания.",
+        "vs-telephony": "Интегрировал SIP-телефонию на Asterisk и FreePBX с CRM. Настроил автоматическую привязку звонков к клиентам, добавил историю взаимодействий и заметки, реализовал генерацию телефонных книг из данных CRM.",
+        "vs-goip": "Объединил телефонные сети с помощью оборудования MikroTik и шлюзов GoIP с SIM-картами разных стран. Для клиентов в Германии и России настроил маршрутизацию через местные номера.",
+        "vs-email": "Разработал систему email-рассылок для маркетинга и возврата клиентов. Настроил персонализацию шаблонов писем по данным CRM.",
+        "vs-infra": "Сократил ежемесячные расходы на инфраструктуру более чем на 50%. Объединил серверы, перенёс телефонию с CentOS и Asterisk на Debian и FreePBX, вывел из эксплуатации старую АТС и лишний сервер, заменил OpenVPN на WireGuard.",
+        "vs-operations": "Самостоятельно сопровождал PostgreSQL, Redis, RabbitMQ и Elasticsearch в рабочей среде, администрировал Linux-серверы и Docker, поддерживал CI/CD, сеть и интеграции сервисов.",
+        "big3-lead": "Руководил пятью разработчиками и отвечал за архитектуру фронтенда, производительность, качество кода, инженерные процессы и соблюдение сроков.",
+        "big3-map": "Разделил монолитную логику отрисовки в Leaflet на независимые слои и ускорил отображение карты со 100 000 и более маркеров примерно в 17 раз, с 3,5 секунды до 200 мс.",
+        "big3-map-profiling": "Профилировал код отрисовки, оптимизировал проверки типов маркеров и убрал отдельные HTML-элементы для точек. Работал с объёмами до 500 000 точек в терминале диспетчера. Целью было поддерживать 60 кадров в секунду.",
+        "big3-cache": "Разработал клиентский кэш на Rust и WebAssembly в Web Worker с IndexedDB, адаптивной пакетной загрузкой и дельта-синхронизацией. Перенёс в браузер обработку больших массивов неизменяемых данных и реализовал локальную фильтрацию по образцу Django.",
+        "big3-cpu": "Снизил среднюю загрузку CPU при обращениях к БД со 120% до 80% при сопоставимой нагрузке за счёт кэширования и фильтрации на клиенте. По данным внутреннего мониторинга снижение составило 40 процентных пунктов, или около 33%.",
+        "big3-bugs": "Снизил число зарегистрированных критических и блокирующих ошибок в рабочей версии на 56%, с 61 во втором полугодии 2024 года до 27 в первом полугодии 2025 года. Разделил домены приложения, внедрил автотесты, документацию и проверки в CI.",
+        "big3-incidents": "Снизил число пользовательских инцидентов на 50%, разделив домены приложения так, чтобы изменения в одном из них не нарушали работу смежных функций.",
+        "big3-response": "Сократил время отклика интерфейса Терминала на 90%, с 3 до 0,3 секунды, по результатам нагрузочных тестов пользовательских сценариев.",
+        "big3-platform": "Развивал корпоративную ГИС для экологии и логистики с охватом 12 регионов и не менее 2 000 транспортных средств.",
+        "big3-contract": "Участвовал в заключении контракта на внедрение системы по всему Казахстану. Определил объём работ по фронтенду, разбил их на задачи и назначил ответственных.",
+        "big3-moscow-contract": "Участвовал в заключении контракта с правительством Московской области на внедрение системы. Руководитель отметил значительный вклад в заключение контрактов в Подмосковье и Казахстане.",
+        "big3-government-delivery": "Вместе с командой выполнил государственный контракт в срок.",
+        "big3-early-delivery": "Выпустил ключевые функции на два месяца раньше срока.",
+        "big3-config": "Перенёс настройки форм Терминала из кода в административную панель и сэкономил в среднем 2–3 часа на каждой доработке шаблона. Аналитики меняли формы самостоятельно, без участия фронтенд-разработчиков, тестирования, регресса и выкладки в продакшен.",
+        "big3-terminal-tasks": "Разделил Терминал на модули, убрал жёстко заданные настройки и упростил доработку типовых форм. По двум примерам из оценки за первое полугодие 2025 года время выполнения задач сократилось в четыре раза (на 75%).",
+        "big3-debugging": "Сократил время поиска и исправления ошибок на 2–3 часа на задачу. Реорганизовал код и настройки, чтобы разработчики быстрее находили изменения и выявляли регрессии.",
+        "big3-ui": "Спроектировал библиотеку переиспользуемых компонентов Angular с независимыми настройками для каждого клиента. Стандартизировал разработку в нескольких командах и ускорил выпуск и адаптацию функций.",
+        "big3-geo": "Создал единый слой интеграции с DaData и Yandex Geo API для работы с геоданными. Упростил подключение новых провайдеров и расширение системы на другие страны.",
+        "big3-signing": "Вместе с коллегой выделил NCALayer и КриптоПро в независимые модули электронной подписи и в три раза сократил время подключения новых провайдеров к системе ЭДО.",
+        "big3-documents": "Автоматизировал массовое подписание документов и перенос маршрутов пакетами, добавил сверку документов в системе ЭДО.",
+        "big3-trackers": "Создал внутренний интерфейс для операторов с авторизацией, фильтрами и таблицами. Реализовал добавление и модерацию трекеров, а также отслеживание транспорта в реальном времени.",
+        "big3-tsp": "Разработал интерфейс оптимизации маршрутов для 5 000 и более точек с использованием алгоритма решения задачи коммивояжёра (TSP).",
+        "big3-analytics": "Разработал модуль визуального анализа данных на карте, который ускорил принятие решений.",
+        "big3-backend": "Реализовал фильтрацию данных и исправлял ошибки в бэкенде на Python и Django.",
+        "big3-mobile": "Адаптировал прежнее приложение для смартфонов и планшетов. Сохранил доступ к привычным функциям и помог удержать клиентов при переходе на новую систему.",
+        "big3-localization": "Создал систему локализации с WYSIWYG-редактором.",
+        "big3-hiring": "Участвовал в найме разработчиков, в том числе в технических собеседованиях.",
+        "big3-mentoring": "Вводил новых разработчиков в проект, проводил обучение, был наставником пяти инженеров и оценивал результаты их работы.",
+        "big3-client-requirements": "Уточнял технические требования напрямую на звонках с заказчиками и согласовывал объём работ с менеджерами проектов и аналитиками.",
+        "big3-planning": "Разбивал требования заказчика на задачи, оценивал их, назначал исполнителей и планировал спринты с учётом зависимостей между фронтендом, бэкендом и дизайном.",
+        "big3-incident-response": "Участвовал в оперативном разборе и устранении инцидентов.",
+        "big3-review": "Внедрил постоянное перекрёстное ревью кода. Каждый разработчик проверял код всех остальных членов команды, включая тимлида.",
+        "big3-feature-environment": "Совместно с DevOps развивал стенд для проверки новых функций. Определял его возможности, требования к их реализации и ожидаемое поведение.",
+        "big3-qa": "Сделал производительность приоритетом разработки. Вместе с QA определял тестовые сценарии, метрики производительности и порядок поиска и исправления дефектов.",
+        "big3-testing": "Внедрил сквозные тесты на Cypress, модульные тесты на Jest и проверки в CI для повышения надёжности платформы.",
+        "big3-docs": "Создал вики проекта и внедрил стандарты технической документации для разработчиков, аналитиков, специалистов по внедрению и тестировщиков.",
+        "big3-compodoc": "Внедрил Compodoc для автоматической генерации документации по коду и контроля её покрытия.",
+        "ros-dashboard": "Разработал и выпустил MVP дашборда для отслеживания валютных курсов, акций и фондовых индексов в реальном времени.",
+        "ros-subscriptions": "Разработал систему подписок на уведомления. Трейдеры могли задавать и повторно использовать формулы и условия срабатывания для каждой валюты или индекса.",
+        "ros-scale": "Спроектировал систему без фиксированного ограничения на число активных подписок и сохранил отзывчивость интерфейса при больших объёмах данных.",
+        "ros-layout": "Реализовал сетку дашборда, в которой трейдеры могли перетаскивать виджеты и выбирать показатели для каждого рабочего пространства.",
+        "ros-customization": "Добавил настройку всех элементов интерфейса приложений, включая окна и пункты меню. Пользователи могли менять интерфейс под себя, а разработчики быстрее вносили изменения.",
+        "ros-config": "Построил основу интерфейса из модульных компонентов Angular, которые можно было повторно использовать при добавлении новых функций.",
+        "smart-ownership": "Как единственный фронтенд-разработчик проекта «Трёхсторонняя сделка» создал на Angular весь пользовательский интерфейс.",
+        "smart-generation": "Автоматизировал подготовку 17 стандартных типов документов для ипотечных и других сделок с недвижимостью с участием застройщиков и клиентов.",
+        "smart-templates": "Добавил настраиваемые шаблоны, чтобы пользователи могли формировать документы для сделок, выходивших за рамки стандартного набора.",
+        "smart-signing": "Внедрил простую электронную подпись (ПЭП) с подтверждением по SMS. После ввода кода в приложении документ подписывался автоматически. Подписание занимало несколько минут.",
+        "smart-monitoring": "Реализовал мониторинг заявок на сделки в реальном времени с обновлением статусов и связанных данных.",
+        "smart-acquisition": "Работал над продуктом для сделок с недвижимостью, который впоследствии приобрели ЦИАН и ПСБ.",
+        "civic-mvp": "За три дня самостоятельно разработал MVP мобильного ГИС-приложения «Родина решений» и бэкенд для общественной кампании в Республике Коми. В приложение вошли интерактивная карта, голосование и обратная связь.",
+        "civic-deployment": "Развернул систему «Родина решений» на Angular, Ionic, ASP.NET Core и SQL Server в среде Windows Server без контейнеров и передал её заказчику для самостоятельного запуска.",
+        "civic-hcs": "Разработал мессенджер и систему заявок для ЖКХ. Жильцы могли связаться с управляющей компанией и подать заявку, а сотрудники компании обрабатывали обращения.",
+        "civic-hcs-apps": "Разработал мобильное приложение для жильцов на Ionic, веб-интерфейс оператора поддержки на Angular и бэкенд платформы ЖКХ на ASP.NET Core.",
+        "etai-anatomy": "Создал интерактивную SVG-карту для назначения биопсии в Physician’s Solution® EMR/EHR. Врач выбирал участок тела на детальной карте, и его медицинское название попадало в документ без ручной отрисовки и подписей.",
+        "etai-scanning": "Разработал локальный сервис на C# и ASP.NET под .NET Framework 4.5 для сканирования документов из IE6 на компьютерах врачей с Windows XP. Через WebSocket команда devices возвращала список сканеров, а scan принимала идентификатор устройства и передавала изображение в браузер в формате Base64.",
+        "etai-data": "Написал SQL-скрипты для миграции данных о лекарствах и МКБ-11. Автоматизировал обновление данных о лекарствах и классификаторов МКБ-10 и МКБ-11 в медицинской системе, которую разрабатывали с 2003 года.",
+        "etai-ux": "По отзывам врачей внёс более 20 улучшений в интерфейс и сценарии работы с электронной медицинской картой.",
+        "etai-etime": "С нуля разработал на Angular клиентскую часть системы управления проектами eTIME. Реализовал регистрацию, профили пользователей, рабочие пространства компаний, доски, задачи и комментарии.",
+        "etai-sync": "Подключил клиентскую часть eTIME к серверному модулю SignalR через WebSocket, чтобы статусы задач и другие изменения синхронизировались у пользователей в реальном времени.",
+        "etai-invitations": "Внедрил приглашения по электронной почте, по которым новые пользователи в один клик попадали в рабочее пространство своей компании в eTIME без предварительной регистрации."
       },
       "projects": {
         "active-inference": {
-          "description": "Реализация Active Inference на TypeScript/JavaScript, опубликованная как npm-пакет.",
+          "description": "Опубликовал в npm реализацию активного вывода по Фристону на TypeScript и JavaScript. Реализовал обучение с распределением Дирихле, расчёт ожидаемой свободной энергии и многошаговое планирование. Добавил семь наборов тестов Vitest и CI на Node.js.",
           "roles": [
             "Автор"
           ]
         },
         "typemud": {
-          "description": "Модульная MUD/Roguelike-платформа: клиент Angular/Electron, сервер Deno/WebSocket и API на NestJS.",
+          "description": "Модульная MUD/Roguelike-платформа: клиент Angular/Electron, сервер Deno/WebSocket с собственным DI-контейнером и API на NestJS.",
           "roles": [
             "Автор"
           ]
         },
         "notsg": {
-          "description": "Игра на Rust, доступная в раннем доступе Steam; разработка продолжается.",
+          "description": "Создал игру на Rust, выпустил её в раннем доступе Steam и продолжил разработку после релиза.",
           "roles": [
             "Автор"
           ]
         },
         "homepage": {
-          "description": "Персональный сайт, созданный с использованием XP.css.",
+          "description": "Разработал сайт на XP.css. Алгоритм BM25 подбирает опыт под вакансию, а генератор собирает двухстраничное PDF-резюме на русском или английском.",
           "roles": [
             "Автор"
-          ]
+          ],
+          "name": "Персональный сайт CodeVanger"
         }
       },
       "publications": {
         "gis-performance": {
-          "summary": "Разбор модульной архитектуры карты и клиентского кэширования с Rust/WASM и IndexedDB."
+          "summary": "Разбор модульной архитектуры карты и клиентского кэширования с Rust/WASM и IndexedDB.",
+          "name": "Как ускорить ГИС-платформу и сохранить рассудок (почти)"
         }
       },
       "skills": {
@@ -1191,6 +2350,18 @@
         },
         "gis": {
           "name": "ГИС"
+        },
+        "ai": {
+          "name": "ИИ и автоматизация"
+        },
+        "communications": {
+          "name": "Телефония и интеграции"
+        },
+        "engineering": {
+          "name": "Инженерные практики"
+        },
+        "leadership": {
+          "name": "Управление продуктом и командой"
         }
       },
       "languages": {
@@ -1209,8 +2380,41 @@
           "amount": 300000,
           "currency": "RUB",
           "net": true
+        },
+        "businessTravel": false
+      },
+      "education": {
+        "sbk": {
+          "institution": "СБК",
+          "area": "Компьютерные информационные технологии",
+          "studyType": "Техник-программист"
         }
-      }
+      },
+      "certificates": {
+        "learn-python-2": {
+          "name": "Learn Python 2 Course"
+        },
+        "learn-html": {
+          "name": "Learn HTML Course"
+        }
+      },
+      "interests": [
+        {
+          "name": "Программирование"
+        },
+        {
+          "name": "Компьютерные игры"
+        },
+        {
+          "name": "Настольные игры"
+        },
+        {
+          "name": "Сборка пластиковых моделей"
+        },
+        {
+          "name": "Чтение"
+        }
+      ]
     }
   }
 }
